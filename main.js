@@ -18,9 +18,61 @@ const people=[
   'Physique':'Environ 1,82 m, cheveux blonds et yeux marron',
   'Affiliations':'X-Men, Facteur-X / X-Factor Investigations, Starjammers, Uncanny Avengers, Confrérie des mauvais mutants, Défenseurs.',
   'Famille et proches':'Lorna Dane (romance emblématique), Christopher Summers (père), Scott Summers (frère), Gabriel Summers (frère).'
+ }],
+ ['Beast', 'Dunfee · Illinois (approx.)', -89.2, 40.0, 'beast.webp',{
+  'Identité civile':'Henry « Hank » Philip McCoy',
+  'Lieu de naissance':'Dunfee, Illinois, États-Unis',
+  'Pouvoir mutant':'Docteur en génétique, biochimiste et chercheur reconnu, Beast possède également une force et une agilité surhumaines.',
+  'Alias et surnoms':'Le Fauve / Beast',
+  'Créateurs':'Stan Lee et Jack Kirby (Uncanny X-Men nº 1, septembre 1963)',
+  'Physique':'Environ 1,80 m, entre 161 et 183 kg',
+  'Affiliations':'X-Men, Institut Xavier, Avengers (Vengeurs), Defenders, Facteur-X, Club-X, S.W.O.R.D.',
+  'Famille et proches':'Trish Tilby (romance emblématique), Bobby Drake (ami), Scott Summers (ami), Jean Grey (amie), Warren Worthington III (ami), Simon Williams (ami).'
+ }],
+ ['Phénix', 'Annandale-on-Hudson', -73.91, 42.03, 'phenix.webp',{
+  'Identité civile':'Jean Elaine Grey-Summers',
+  'Lieu de naissance':'Annandale-on-Hudson, État de New York, États-Unis',
+  'Pouvoir mutant':'Jean peut lire les pensées et manipuler mentalement ses adversaires. Elle maîtrise aussi la télékinésie, qui lui permet de déplacer des objets, de créer des champs de force ou de voler.',
+  'Alias et surnoms':'Marvel Girl, Strange Girl, Phénix, Phénix Noir',
+  'Créateurs':'Stan Lee et Jack Kirby (Uncanny X-Men nº 1, septembre 1963)',
+  'Physique':'1,67 m, cheveux roux et yeux verts',
+  'Affiliations':'Ancienne membre des X-Men, des Douze, des Épouses de Set, de Facteur-X (X-Factor), des X-Terminateurs (X-Terminators).',
+  'Famille et proches':'Scott Summers (époux / romance emblématique), Pr Charles Xavier (ami), Ororo Munroe (amie), Logan (ami).'
+ }],
+ ['Gambit', 'La Nouvelle-Orléans', -90.0715, 29.9511, 'gambit.webp',{
+  'Identité civile':'Rémy Étienne LeBeau',
+  'Lieu de naissance':'La Nouvelle-Orléans, Louisiane, États-Unis',
+  'Pouvoir mutant':'Il charge l’énergie potentielle d’objets (surtout inanimés) pour les faire exploser, avec une prédilection pour les cartes à jouer.',
+  'Alias et surnoms':'Gambit, le Diable Blanc, le Cajun',
+  'Créateurs':'Chris Claremont et Jim Lee (Uncanny X-Men Annual, juillet 1990)',
+  'Physique':'Cheveux bruns/auburn, yeux rouges (souvent à cornée noire), environ 1,80 m pour 80 kg',
+  'Affiliations':'X-Men (dont l’Équipe Bleue), Guilde des voleurs / Guildes unifiées, Maraudeurs (passé), Cavaliers d’Apocalypse (passé), XSE.',
+  'Famille et proches':'Rogue (épouse / romance emblématique), Bella Donna Boudreaux (ex-épouse), Jean-Luc LeBeau (père adoptif, décédé).'
+ }],
+ ['Polaris', 'Californie du Nord (probable)', -122.4, 40.6, 'polaris.webp',{
+  'Identité civile':'Lorna Dane',
+  'Lieu de naissance':'Inconnu, sans doute au nord de la Californie, États-Unis',
+  'Pouvoir mutant':'Elle peut manipuler les champs magnétiques, modifier les métaux à un niveau moléculaire et générer des champs de force. Elle possède également la capacité de voler.',
+  'Alias et surnoms':'Magnétrix, M-2, Pestilence (Cavalier d’Apocalypse), Polarity (futur alternatif)',
+  'Créateurs':'Arnold Drake et Jim Steranko (X-Men nº 49, octobre 1968)',
+  'Physique':'1,74 m, cheveux verts et yeux verts.',
+  'Affiliations':'Facteur X, X-Factor Investigations, Starjammers, X-Men, Cavaliers d’Apocalypse, Acolytes, Maraudeurs (alors possédée par Malice), la Promesse, les Douze.',
+  'Famille et proches':'Alex Summers (romance emblématique), Magnéto (père).'
+ }],
+ ['Wolverine', 'Alberta', -114.5, 54.5, 'wolverine.webp',{
+  'Identité civile':'James Howlett, surnommé Logan',
+  'Lieu de naissance':'Alberta, Canada',
+  'Pouvoir mutant':'Wolverine possède six griffes osseuses rétractables (trois par main). Son squelette a été lié à l’adamantium par le programme Arme X, le rendant quasi indestructible. Il possède des sens surdéveloppés et une capacité de régénération rapide face aux blessures.',
+  'Alias et surnoms':'Serval (dans les anciennes traductions françaises), Arme X, « Patch », le Borgne',
+  'Créateurs':'Roy Thomas, Len Wein et John Romita Sr (Incredible Hulk nº 180, octobre 1974)',
+  'Physique':'1,60 m, cheveux noirs.',
+  'Affiliations':'X-Men, New Avengers, division Alpha / projets d’opérations secrètes.',
+  'Famille et proches':'Mariko Yashida (épouse), Laura Kinney / X-23 (fille), Jean Grey (romance emblématique), Ororo Munroe (amie).'
  }]
 ]
-const initialView=[-143,41]
+document.querySelector('.status').textContent=people.length+' personnages'
+directory.querySelector('.small').textContent='Les '+people.length+' personnages'
+const initialView=[-115,41]
 const c=earth.getContext('2d'),proj=geo.geoOrthographic(),path=geo.geoPath(proj,c),grid=geo.geoGraticule10()
 let land,w,h,r,x,y,lon=initialView[0],lat=initialView[1],z=1,drag,lock=false,timer,selected
 function hide(){clearTimeout(timer);bio.hidden=true;lock=false;selected?.classList.remove('active')}

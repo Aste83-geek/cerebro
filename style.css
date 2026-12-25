@@ -55,3 +55,6 @@ body{background-size:auto 100%}
 #bio dt{color:#7ceaff;font-size:13px;margin:14px 0 3px}
 #bio dd{margin:0;color:#e3effa;line-height:1.45}
 @media(max-width:480px){#bio{padding:14px;max-height:82dvh}.profile{gap:10px}}
+.profile>div{min-width:0;overflow-wrap:anywhere}
+#directory small{text-align:right}
+#directory{max-height:min(70dvh,calc(96dvh - 66px))}
