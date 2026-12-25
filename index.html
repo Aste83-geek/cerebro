@@ -1,0 +1,56 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ORBIS — Atlas des personnages</title>
+<link rel="stylesheet" href="style.css">
+<canvas id="earth">
+</canvas>
+<div id="pins">
+</div>
+<header>
+<div class="row logo">
+<svg viewBox="0 0 44 44">
+<circle cx="22" cy="22" r="16"/>
+<g transform="rotate(-35 22 22)">
+<ellipse cx="22" cy="22" rx="24" ry="7"/>
+<ellipse cx="22" cy="22" rx="8" ry="16"/>
+</g>
+</svg>ORBIS<span class="small">Atlas des personnages</span>
+</div>
+<div class="row">
+<button id="list">
+<svg viewBox="0 0 24 24">
+<path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/>
+</svg>Personnages</button>
+<button class="round" id="full" aria-label="Plein écran">
+<svg viewBox="0 0 24 24">
+<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+</svg>
+</button>
+</div>
+</header>
+<footer>
+<div class="row small status">12 personnages</div>
+<div class="row hint">
+<svg viewBox="0 0 24 24">
+<rect x="5" y="2" width="14" height="20" rx="7"/>
+<path d="M12 6v4"/>
+</svg>Glissez pour tourner · Survolez un point</div>
+<div class="row">
+<button class="round" id="minus" aria-label="Zoom arrière">−</button>
+<button class="round" id="reset" aria-label="Recentrer">
+<svg viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="7"/>
+<path d="M12 2v5m0 10v5M2 12h5m10 0h5"/>
+</svg>
+</button>
+<button class="round" id="plus" aria-label="Zoom avant">+</button>
+</div>
+</footer>
+<aside id="directory" hidden>
+<div class="small">Les 12 personnages</div>
+</aside>
+<aside id="bio" hidden>
+</aside>
+<script src="geo.js">
+</script>
+<script src="main.js">
+</script>
+</html>
