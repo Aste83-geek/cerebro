@@ -5,19 +5,19 @@ const people=[
   'Pouvoir mutant':'Ses yeux émettent des rayons rougeâtres d’énergie cinétique. Dans les comics classiques, ces rayons frappent sans brûler. Des traumatismes subis dans l’enfance rendent leur contrôle difficile.',
   'Alias et surnoms':'Cyclope (Cyclops en VO), « Slim », Slym Dayspring',
   'Créateurs':'Stan Lee et Jack Kirby (Uncanny X-Men nº 1, septembre 1963)',
-  'Physique':'1,85 m, cheveux châtains',
-  'Affiliations':'Leader historique des X-Men, membre de X-Factor (Facteur-X) et des Cinq Phénix, dirigeant d’Utopia dans les comics.',
-  'Famille et proches':'Frère d’Alex Summers (Havok) et de Gabriel Summers (Vulcain), Scott a partagé sa vie avec Madelyne Pryor et Jean Grey. Il est le père de Nathan (Cable).'
+  'Physique':'1,85 m, yeux rouges et cheveux châtains',
+  'Affiliations':'Leader historique des X-Men, X-Factor (Facteur-X), Cinq Phénix, dirigeant d’Utopia.',
+  'Famille et proches':'Jean Grey (épouse / romance emblématique), Alex Summers (frère), Gabriel Summers (frère), Nathan Summers (fils).'
  }],
  ['Havok','Honolulu',-157.8583,21.3069,'havok.webp',{
   'Identité civile':'Alexander « Alex » Summers',
   'Lieu de naissance':'Honolulu, Hawaï, États-Unis',
   'Pouvoir mutant':'Comme une batterie vivante, Havok absorbe l’énergie cosmique ambiante, notamment l’énergie stellaire, les rayons X et les rayons gamma. Il la libère sous forme d’ondes de plasma très destructrices, souvent canalisées par ses bras ou régulées par son costume.',
   'Alias et surnoms':'Havok, Mutant X, Magistrat Summers, Prince Goblyn, Alex Blanding, Tron',
-  'Créateurs':'Arnold Drake et Don Heck. Neal Adams est également associé aux débuts du personnage (Uncanny X-Men nº 54, mars 1969)',
+  'Créateurs':'Arnold Drake et Don Heck, Neal Adams (Uncanny X-Men nº 54, mars 1969)',
   'Physique':'Environ 1,82 m, cheveux blonds et yeux marron',
   'Affiliations':'X-Men, Facteur-X / X-Factor Investigations, Starjammers, Uncanny Avengers, Confrérie des mauvais mutants, Défenseurs.',
-  'Famille et proches':'Fils de Christopher Summers (Corsaire) et de Katherine Anne Summers. frère de Scott Summers (Cyclope) et Gabriel Summers (Vulcain). Il a longtemps été en couple avec Lorna Dane (Polaris).'
+  'Famille et proches':'Lorna Dane (romance emblématique), Christopher Summers (père), Scott Summers (frère), Gabriel Summers (frère).'
  }]
 ]
 const initialView=[-143,41]
