@@ -26,34 +26,115 @@ function show(i,pinned){
 function leave(){if(!lock)timer=setTimeout(hide,240)}
 bio.onmouseenter=()=>clearTimeout(timer);bio.onmouseleave=leave
 people.forEach(([name,city,a,b],i)=>{
- let el=document.createElement('button');el.className='pin';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&e.pointerType==='mouse')show(i,false)};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
- let item=document.createElement('button');item.innerHTML=name+'<small>'+city+'</small>';item.onclick=()=>{lon=a;lat=b;draw();show(i,true)};directory.append(item)
+ let el=document.createElement('button');el.className='pin';el.style.cssText='left:0;top:0;will-change:transform';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&e.pointerType==='mouse')show(i,false)};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
+ let item=document.createElement('button');item.innerHTML=name+'<small>'+city+'</small>';item.onclick=()=>{lon=a;lat=b;flush();show(i,true)};directory.append(item)
 })
-function draw(){
- c.clearRect(0,0,w,h);r=Math.min(w*.422,h*.343)*z;x=w/2;y=h*.465
- proj.scale(r).translate([x,y]).rotate([-lon,-lat])
- function paint(obj,color,width){c.beginPath();path(obj);if(width){c.strokeStyle=color;c.lineWidth=width;c.stroke()}else{c.fillStyle=color;c.fill()}}
- const sphere={type:'Sphere'}
- let g=c.createRadialGradient(x,y,0,x,y,r);['#021945ef','#053885f5','#057dd4','#6aeaff'].forEach((col,i)=>g.addColorStop([0,.78,.965,1][i],col))
- c.shadowColor='#099bff';c.shadowBlur=44;paint(sphere,g);c.shadowBlur=0
- paint(grid,'#72ddff88',.8)
- if(land){
- paint(land,'#49caffba');paint(land,'#c1ffff',.95)
- c.save();c.beginPath();path(land);c.clip();c.fillStyle='#b9ffff'
- for(let j=y-r;j<y+r;j+=3)for(let k=x-r;k<x+r;k+=3)c.fillRect(k,j,1.35,1.35)
- c.restore()}
- paint(sphere,'#caffff',1.8)
- people.forEach(([, ,a,b],i)=>{let [u,v]=proj([a,b]),el=pins.children[i],d=Math.PI/180
- el.hidden=Math.sin(lat*d)*Math.sin(b*d)+Math.cos(lat*d)*Math.cos(b*d)*Math.cos((lon-a)*d)<.035
- el.style.left=u+'px';el.style.top=v+'px'})
+
+// Le halo reste indépendant du canevas animé.
+const halo=document.createElement('div')
+halo.style.cssText='position:absolute;pointer-events:none;border-radius:50%;background:radial-gradient(circle closest-side,#021945ef,#053885f5 78%,#057dd4 96.5%,#6aeaff);box-shadow:0 0 44px #099bff;outline:1.8px solid #caffff'
+earth.before(halo)
+const tile=document.createElement('canvas')
+tile.width=tile.height=3
+const brush=tile.getContext('2d')
+brush.fillStyle='#49caffba'
+brush.fillRect(0,0,3,3)
+brush.fillStyle='#b9ffff'
+brush.fillRect(0,0,1.35,1.35)
+const dots=c.createPattern(tile,'repeat')
+let frame=0, previousRadius=0
+function schedule(){
+ if(!frame) frame=requestAnimationFrame(draw)
 }
-onresize=()=>{hide();w=innerWidth;h=innerHeight;let s=Math.min(devicePixelRatio,2);earth.width=w*s;earth.height=h*s;earth.style.width=w+'px';earth.style.height=h+'px';c.scale(s,s);draw()}
-onresize();fetch('land.json').then(res=>res.json()).then(data=>{land=geo.feature(data,data.objects.land);draw()})
-earth.onpointerdown=e=>{hide();directory.hidden=true;earth.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,lon,lat]}
-earth.onpointermove=e=>{if(drag){lon=drag[2]-(e.clientX-drag[0])*65/r;lat=Math.max(-90,Math.min(90,drag[3]+(e.clientY-drag[1])*65/r));draw()}}
-earth.onlostpointercapture=()=>drag=null
-function zoom(delta){hide();z=Math.max(.65,Math.min(2.2,z+delta));draw()}
-plus.onclick=()=>zoom(.15);minus.onclick=()=>zoom(-.15);earth.onwheel=e=>zoom(-Math.sign(e.deltaY)*.08)
+function flush(){
+ if(frame) cancelAnimationFrame(frame)
+ draw()
+}
+function draw(){
+ frame=0
+ r=Math.min(w*.422,h*.343)*z
+ x=w/2
+ y=h*.465
+ const extent=Math.max(previousRadius,r)+4
+ c.clearRect(x-extent,y-extent,2*extent,2*extent)
+ if(previousRadius!==r){
+  Object.assign(halo.style,{left:x-r+'px',top:y-r+'px',width:2*r+'px',height:2*r+'px'})
+  previousRadius=r
+ }
+ proj.scale(r).translate([x,y]).rotate([-lon,-lat])
+ c.beginPath()
+ path(grid)
+ c.strokeStyle='#72ddff88'
+ c.lineWidth=.8
+ c.stroke()
+ if(land){
+  // Une seule projection pour le remplissage et le trait de côte.
+  c.beginPath()
+  path(land)
+  c.fillStyle=dots
+  c.fill()
+  c.strokeStyle='#c1ffff'
+  c.lineWidth=.95
+  c.stroke()
+ }
+ const d=Math.PI/180
+ people.forEach(([, ,a,b],i)=>{
+  const el=pins.children[i]
+  const behind=Math.sin(lat*d)*Math.sin(b*d)+Math.cos(lat*d)*Math.cos(b*d)*Math.cos((lon-a)*d)<.035
+  if(el.hidden!==behind) el.hidden=behind
+  if(behind)return
+  const [u,v]=proj([a,b])
+  el.style.transform='translate3d('+(u-16)+'px,'+(v-16)+'px,0)'
+ })
+}
+onresize=()=>{
+ hide()
+ w=innerWidth
+ h=innerHeight
+ const scale=Math.min(devicePixelRatio,1.5,Math.sqrt(3000000/(w*h)))
+ earth.width=Math.round(w*scale)
+ earth.height=Math.round(h*scale)
+ earth.style.width=w+'px'
+ earth.style.height=h+'px'
+ c.scale(scale,scale)
+ previousRadius=0
+ flush()
+}
+onresize()
+fetch('land.json').then(res=>res.json()).then(data=>{
+ land=geo.feature(data,data.objects.land)
+ schedule()
+})
+earth.onpointerdown=e=>{
+ if(!e.isPrimary || e.button!==0)return
+ hide()
+ directory.hidden=true
+ earth.setPointerCapture(e.pointerId)
+ drag=[e.clientX,e.clientY,lon,lat,e.pointerId]
+ earth.style.cursor='grabbing'
+}
+earth.onpointermove=e=>{
+ if(!drag||drag[4]!==e.pointerId)return
+ lon=drag[2]-(e.clientX-drag[0])*58/r
+ lat=Math.max(-90,Math.min(90,drag[3]+(e.clientY-drag[1])*58/r))
+ schedule()
+}
+earth.onlostpointercapture=earth.onpointercancel=earth.onpointerup=e=>{
+ if(drag&&drag[4]===e.pointerId){drag=null;earth.style.cursor=''}
+}
+function zoom(delta){
+ hide()
+ z=Math.max(.65,Math.min(2.2,z+delta))
+ schedule()
+}
+plus.onclick=()=>zoom(.15)
+minus.onclick=()=>zoom(-.15)
+earth.onwheel=e=>{
+ if(e.ctrlKey)return
+ e.preventDefault()
+ const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?h:1)
+ zoom(-Math.max(-.12,Math.min(.12,delta*.001)))
+}
 reset.onclick=()=>{lon=10;lat=15;z=1;zoom(0)}
 list.onclick=()=>{hide();directory.hidden=!directory.hidden}
 onkeydown=e=>{if(e.key==='Escape'){hide();directory.hidden=true}}

@@ -1,4 +1,4 @@
-ORBIS — Code source
+CEREBRO — Code source
 
 Décompressez l’archive. Dans le dossier qui contient index.html, lancez
 python -m http.server 8000
@@ -15,3 +15,5 @@ index.html contient l’interface et style.css son apparence.
 room.webp est le décor. font.woff2 contient Space Grotesk.
 geo.js regroupe les bibliothèques de projection et de lecture des données.
 land.json contient les contours des terres de Natural Earth via world-atlas.
+
+x_logo.webp est le logo affiché dans l’en-tête et dans l’onglet du navigateur.

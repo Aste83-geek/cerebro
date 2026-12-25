@@ -13,7 +13,7 @@ button{pointer-events:auto;font:inherit;color:inherit;background:#051728bc;borde
 button:hover,button:focus-visible{background:#124465;border-color:#86faff}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .logo{font-size:26px;letter-spacing:6px}
-.logo svg{width:43px;height:43px;color:#7cefff}
+.logo img{width:43px;height:auto;display:block}
 .small{font:11px monospace;letter-spacing:2px;text-transform:uppercase;color:#b1d5e8}
 .logo span{border-left:1px solid #96ceee66;padding:6px 0 6px 20px}
 .round{width:44px;padding:0}
@@ -34,9 +34,9 @@ aside .round{float:right;width:30px;height:30px}
 #bio .small{color:#ffd590}
  [hidden]{display:none!important}
 
-@media(max-width:740px){.logo span,.status,#full{display:none}
-.logo{font-size:19px;gap:7px}
-.logo svg{width:32px}
+@media(max-width:820px){.logo span,.status,#full{display:none}
+.logo{font-size:clamp(14px,4.6vw,19px);letter-spacing:2px;gap:7px}
+.logo img{width:32px}
 button{font-size:13px;padding:0 14px}
 footer{flex-direction:column;gap:16px}
 .hint{position:static;transform:none;font-size:12px}
@@ -44,3 +44,5 @@ body{background-size:auto 100%}
 .row{gap:9px}
 }
 
+
+@media(max-width:360px){#list{padding:0 10px;gap:5px}.logo img{width:28px}}
