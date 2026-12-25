@@ -6,10 +6,7 @@ ou, sur Windows, py -m http.server 8000
 Ouvrez http://localhost:8000 dans votre navigateur.
 Un serveur local permet au navigateur de charger land.json.
 
-main.js contient les interactions et les biographies. Chaque ligne du tableau people
-indique le nom, la ville, la longitude, la latitude, le métier et le récit.
-Les coordonnées sont en degrés décimaux. Ouest et sud sont négatifs.
-Si vous changez le nombre de personnages, ajustez aussi les deux compteurs dans index.html.
+main.js contient les fiches et les coordonnées, en longitude puis latitude. Les portraits sont cyclope.webp et havok.webp.
 
 index.html contient l’interface et style.css son apparence.
 room.webp est le décor. font.woff2 contient Space Grotesk.

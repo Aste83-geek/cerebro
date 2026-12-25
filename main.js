@@ -1,32 +1,47 @@
 const people=[
-['Alma Morel','Paris',2.35,48.86,'Cartographe','En restaurant un plan du métro, Alma découvre une station effacée de toutes les archives. Chaque nuit, elle en relève les accès au son des rames.'],
-['Malik Diop','Dakar',-17.45,14.7,'Radioamateur','Depuis le toit de sa maison, Malik capte des messages émis par un navire disparu. Il reconnaît la voix de son grand-père dans le dernier enregistrement.'],
-['Nour Hassan','Le Caire',31.24,30.04,'Archéologue','Nour étudie les marques laissées par les crues du Nil. Sous une ancienne écluse, elle a retrouvé les coordonnées de douze villes.'],
-['Zola Naidoo','Le Cap',18.42,-33.92,'Océanographe','Zola suit les courants de l’Atlantique Sud. Ses bouées viennent de détecter une pulsation régulière qui se déplace à contre-courant.'],
-['Ravi Shah','Mumbai',72.88,19.08,'Horloger','Ravi répare les horloges de la gare centrale. Un matin, toutes se sont arrêtées à la même seconde, sauf celle que lui avait confiée une voyageuse.'],
-['Inga Jónsdóttir','Reykjavík',-21.94,64.15,'Sismologue','Inga écoute les vibrations de la péninsule volcanique. Elle y a isolé un signal dont le rythme reproduit celui des marées.'],
-['Lia Costa','Rio de Janeiro',-43.17,-22.91,'Photographe','Sur les négatifs hérités de sa mère, Lia repère une même silhouette à trente ans d’intervalle. Elle repart sur les lieux de chaque cliché.'],
-['Elias Reed','New York',-74,40.71,'Archiviste','Elias classe les lettres jamais distribuées de Manhattan. Douze enveloppes portent la même adresse, dans une rue qui n’a jamais existé.'],
-['Aiko Mori','Tokyo',139.69,35.68,'Acousticienne','Aiko enregistre le silence des temples avant l’aube. Un bourdonnement venu du sous-sol la conduit aux premières lignes du métro.'],
-['Mila Torres','Lima',-77.04,-12.05,'Astronome','Mila compare les cartes du ciel de trois générations. Elle cherche une lumière qui réapparaît chaque année sous la même latitude.'],
-['Noah Bell','Sydney',151.21,-33.87,'Plongeur','Noah explore les épaves de la baie. Il a remonté un compas dont l’aiguille pointe vers une île absente des cartes.'],
-['Sacha Orlov','Novossibirsk',82.92,55.03,'Ingénieur','Sacha entretient les antennes de la plaine sibérienne. Par grand froid, elles dessinent sur son écran une carte lumineuse de la Terre.']]
+ ['Cyclope','Anchorage',-149.9003,61.2181,'cyclope.webp',{
+  'Nom véritable':'Scott Summers',
+  'Lieu de naissance':'Anchorage, Alaska, États-Unis',
+  'Pouvoir mutant':'Ses yeux émettent des rayons rougeâtres d’énergie cinétique. Dans les comics classiques, ces rayons frappent sans brûler. Des traumatismes subis dans l’enfance rendent leur contrôle difficile.',
+  'Alias et surnoms':'Cyclope (Cyclops en VO), « Slim », Slym Dayspring',
+  'Créateurs':'Stan Lee et Jack Kirby (Uncanny X-Men nº 1, septembre 1963)',
+  'Physique':'1,85 m dans les comics',
+  'Affiliations':'Leader historique des X-Men, membre de X-Factor (Facteur-X) et des Cinq Phénix, dirigeant d’Utopia dans les comics.',
+  'Famille et proches':'Frère d’Alex Summers (Havok) et de Gabriel Summers (Vulcain), Scott a partagé sa vie avec Madelyne Pryor et Jean Grey. Il est le père de Nathan (Cable).'
+ }],
+ ['Havok','Honolulu',-157.8583,21.3069,'havok.webp',{
+  'Identité civile':'Alexander « Alex » Summers',
+  'Lieu de naissance':'Honolulu, Hawaï, États-Unis',
+  'Pouvoir mutant':'Comme une batterie vivante, Havok absorbe l’énergie cosmique ambiante, notamment l’énergie stellaire, les rayons X et les rayons gamma. Il la libère sous forme d’ondes de plasma très destructrices, souvent canalisées par ses bras ou régulées par son costume.',
+  'Alias et surnoms':'Mutant X, Magistrat Summers, Prince Goblyn, Alex Blanding, Tron',
+  'Créateurs':'Arnold Drake et Don Heck. Neal Adams est également associé aux débuts du personnage dans Uncanny X-Men nº 54 (mars 1969).',
+  'Physique':'Environ 1,82 m, cheveux blonds et yeux marron',
+  'Affiliations':'X-Men, Facteur-X / X-Factor Investigations, Starjammers, Uncanny Avengers, Confrérie des mauvais mutants, Défenseurs.',
+  'Famille et proches':'Fils de Christopher Summers (Corsaire) et de Katherine Anne Summers. Scott Summers (Cyclope) est son frère aîné et Gabriel Summers (Vulcain) son frère cadet.'
+ }]
+]
+const initialView=[-143,41]
 const c=earth.getContext('2d'),proj=geo.geoOrthographic(),path=geo.geoPath(proj,c),grid=geo.geoGraticule10()
-let land,w,h,r,x,y,lon=10,lat=15,z=1,drag,lock=false,timer,selected
+let land,w,h,r,x,y,lon=initialView[0],lat=initialView[1],z=1,drag,lock=false,timer,selected
 function hide(){clearTimeout(timer);bio.hidden=true;lock=false;selected?.classList.remove('active')}
 function show(i,pinned){
  hide();lock=pinned;directory.hidden=true
- let [name,city,a,b,job,story]=people[i];selected=pins.children[i];selected.classList.add('active')
- bio.innerHTML='<button aria-label="Fermer" class="round">×</button><div class="small">'+city+'</div><h2>'+name+'</h2><small>'+job+'</small><p>'+story+'</p>'
+ const [name,city,a,b,portrait,fields]=people[i]
+ selected=pins.children[i]
+ selected.classList.add('active')
+ const rows=Object.entries(fields).map(([label,value])=>
+  `<dt>${label}</dt><dd>${value}</dd>`).join('')
+ bio.innerHTML=`<button aria-label="Fermer" class="round">×</button><div class="profile"><img src="${portrait}" alt="${name}"><div><div class="small">${city}</div><h2>${name}</h2></div></div><dl>${rows}</dl>`
+ bio.scrollTop=0
  bio.firstChild.onclick=hide;bio.hidden=false
  let [u,v]=proj([a,b]),bw=bio.offsetWidth
- bio.style.left=Math.max(8,Math.min(w-bw-8,u+bw+26<w?u+22:u-bw-22))+'px'
+ bio.style.left=Math.max(8,Math.min(w-bw-8,u<w/2?u+18:u-bw-18))+'px'
  bio.style.top=Math.max(8,Math.min(h-bio.offsetHeight-10,v-bio.offsetHeight/2))+'px'
 }
-function leave(){if(!lock)timer=setTimeout(hide,240)}
+function leave(){clearTimeout(timer);if(!lock)timer=setTimeout(hide,420)}
 bio.onmouseenter=()=>clearTimeout(timer);bio.onmouseleave=leave
 people.forEach(([name,city,a,b],i)=>{
- let el=document.createElement('button');el.className='pin';el.style.cssText='left:0;top:0;will-change:transform';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&e.pointerType==='mouse')show(i,false)};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
+ let el=document.createElement('button');el.className='pin';el.style.cssText='left:0;top:0;will-change:transform';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&directory.hidden&&e.pointerType==='mouse')show(i,false)};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
  let item=document.createElement('button');item.innerHTML=name+'<small>'+city+'</small>';item.onclick=()=>{lon=a;lat=b;flush();show(i,true)};directory.append(item)
 })
 
@@ -135,7 +150,7 @@ earth.onwheel=e=>{
  const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?h:1)
  zoom(-Math.max(-.12,Math.min(.12,delta*.001)))
 }
-reset.onclick=()=>{lon=10;lat=15;z=1;zoom(0)}
+reset.onclick=()=>{[lon,lat]=initialView;z=1;zoom(0)}
 list.onclick=()=>{hide();directory.hidden=!directory.hidden}
 onkeydown=e=>{if(e.key==='Escape'){hide();directory.hidden=true}}
 full.hidden=!document.fullscreenEnabled;full.onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()

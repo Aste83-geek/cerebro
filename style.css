@@ -46,3 +46,12 @@ body{background-size:auto 100%}
 
 
 @media(max-width:360px){#list{padding:0 10px;gap:5px}.logo img{width:28px}}
+#bio{width:min(410px,calc(100vw - 16px));max-height: min(80dvh,740px);padding:18px 22px 24px;overscroll-behavior:contain;scrollbar-color:#4cb6db #061b2d}
+#bio .round{position:sticky;top:0;background:#09253c;z-index:1}
+.profile{display:flex;align-items:center;gap:18px;background:radial-gradient(circle at 17% 50%,#10609588,transparent 47%);border-bottom:1px solid #609fc45c;padding-bottom:12px}
+.profile img{width:34%;height:clamp(120px,22vh,185px);object-fit:contain}
+.profile h2{font-size:clamp(25px,3vw,34px);margin:4px 0}
+#bio dl{margin:0}
+#bio dt{color:#7ceaff;font-size:13px;margin:14px 0 3px}
+#bio dd{margin:0;color:#e3effa;line-height:1.45}
+@media(max-width:480px){#bio{padding:14px;max-height:82dvh}.profile{gap:10px}}
