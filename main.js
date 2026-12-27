@@ -281,13 +281,14 @@ function show(i,pinned){
  const rows=Object.entries(fields).map(([label,value])=>
   `<dt>${label}</dt><dd>${value}</dd>`).join('')
  bio.innerHTML=`<button aria-label="Fermer" class="round">×</button><div class="profile"><img src="${portrait}" alt="${name}"><div><div class="small">${city}</div><h2>${name}</h2></div></div><dl>${rows}</dl>`
- bio.scrollTop=0
  bio.firstChild.onclick=hide;bio.hidden=false
  fitName()
  const {left,top}=selected.getBoundingClientRect()
  const u=left+16,v=top+16,bw=bio.offsetWidth
  bio.style.left=Math.max(8,Math.min(w-bw-8,u<w/2?u+18:u-bw-18))+'px'
  bio.style.top=Math.max(8,Math.min(h-bio.offsetHeight-10,v-bio.offsetHeight/2))+'px'
+ // Réinitialiser le défilement une fois la fiche visible et dimensionnée.
+ bio.scrollTop=0
 }
 function leave(){clearTimeout(timer);if(!lock)timer=setTimeout(hide,420)}
 bio.onmouseenter=()=>clearTimeout(timer);bio.onmouseleave=leave
