@@ -1,74 +1,260 @@
 const people=[
- ['Cyclope','Anchorage',-149.9003,61.2181,'cyclope.webp',{
-  'Identité civile':'Scott Summers',
-  'Lieu de naissance':'Anchorage, Alaska, États-Unis',
-  'Pouvoir mutant':'Ses yeux émettent des rayons rougeâtres d’énergie cinétique. Dans les comics classiques, ces rayons frappent sans brûler. Des traumatismes subis dans l’enfance rendent leur contrôle difficile.',
-  'Alias et surnoms':'Cyclope (Cyclops en VO), « Slim », Slym Dayspring',
-  'Créateurs':'Stan Lee et Jack Kirby (Uncanny X-Men nº 1, septembre 1963)',
-  'Physique':'1,85 m, yeux rouges et cheveux châtains',
-  'Affiliations':'Leader historique des X-Men, X-Factor (Facteur-X), Cinq Phénix, dirigeant d’Utopia.',
-  'Famille et proches':'Jean Grey (épouse / romance emblématique), Alex Summers (frère), Gabriel Summers (frère), Nathan Summers (fils).'
- }],
- ['Havok','Honolulu',-157.8583,21.3069,'havok.webp',{
-  'Identité civile':'Alexander « Alex » Summers',
-  'Lieu de naissance':'Honolulu, Hawaï, États-Unis',
-  'Pouvoir mutant':'Comme une batterie vivante, Havok absorbe l’énergie cosmique ambiante, notamment l’énergie stellaire, les rayons X et les rayons gamma. Il la libère sous forme d’ondes de plasma très destructrices, souvent canalisées par ses bras ou régulées par son costume.',
-  'Alias et surnoms':'Havok, Mutant X, Magistrat Summers, Prince Goblyn, Alex Blanding, Tron',
-  'Créateurs':'Arnold Drake et Don Heck, Neal Adams (Uncanny X-Men nº 54, mars 1969)',
-  'Physique':'Environ 1,82 m, cheveux blonds et yeux marron',
-  'Affiliations':'X-Men, Facteur-X / X-Factor Investigations, Starjammers, Uncanny Avengers, Confrérie des mauvais mutants, Défenseurs.',
-  'Famille et proches':'Lorna Dane (romance emblématique), Christopher Summers (père), Scott Summers (frère), Gabriel Summers (frère).'
- }],
- ['Beast', 'Dunfee · Illinois (approx.)', -89.2, 40.0, 'beast.webp',{
-  'Identité civile':'Henry « Hank » Philip McCoy',
-  'Lieu de naissance':'Dunfee, Illinois, États-Unis',
-  'Pouvoir mutant':'Docteur en génétique, biochimiste et chercheur reconnu, Beast possède également une force et une agilité surhumaines.',
-  'Alias et surnoms':'Le Fauve / Beast',
-  'Créateurs':'Stan Lee et Jack Kirby (Uncanny X-Men nº 1, septembre 1963)',
-  'Physique':'Environ 1,80 m, entre 161 et 183 kg',
-  'Affiliations':'X-Men, Institut Xavier, Avengers (Vengeurs), Defenders, Facteur-X, Club-X, S.W.O.R.D.',
-  'Famille et proches':'Trish Tilby (romance emblématique), Bobby Drake (ami), Scott Summers (ami), Jean Grey (amie), Warren Worthington III (ami), Simon Williams (ami).'
- }],
- ['Phénix', 'Annandale-on-Hudson', -73.91, 42.03, 'phenix.webp',{
-  'Identité civile':'Jean Elaine Grey-Summers',
-  'Lieu de naissance':'Annandale-on-Hudson, État de New York, États-Unis',
-  'Pouvoir mutant':'Jean peut lire les pensées et manipuler mentalement ses adversaires. Elle maîtrise aussi la télékinésie, qui lui permet de déplacer des objets, de créer des champs de force ou de voler.',
-  'Alias et surnoms':'Marvel Girl, Strange Girl, Phénix, Phénix Noir',
-  'Créateurs':'Stan Lee et Jack Kirby (Uncanny X-Men nº 1, septembre 1963)',
-  'Physique':'1,67 m, cheveux roux et yeux verts',
-  'Affiliations':'Ancienne membre des X-Men, des Douze, des Épouses de Set, de Facteur-X (X-Factor), des X-Terminateurs (X-Terminators).',
-  'Famille et proches':'Scott Summers (époux / romance emblématique), Pr Charles Xavier (ami), Ororo Munroe (amie), Logan (ami).'
- }],
- ['Gambit', 'La Nouvelle-Orléans', -90.0715, 29.9511, 'gambit.webp',{
-  'Identité civile':'Rémy Étienne LeBeau',
-  'Lieu de naissance':'La Nouvelle-Orléans, Louisiane, États-Unis',
-  'Pouvoir mutant':'Il charge l’énergie potentielle d’objets (surtout inanimés) pour les faire exploser, avec une prédilection pour les cartes à jouer.',
-  'Alias et surnoms':'Gambit, le Diable Blanc, le Cajun',
-  'Créateurs':'Chris Claremont et Jim Lee (Uncanny X-Men Annual, juillet 1990)',
-  'Physique':'Cheveux bruns/auburn, yeux rouges (souvent à cornée noire), environ 1,80 m pour 80 kg',
-  'Affiliations':'X-Men (dont l’Équipe Bleue), Guilde des voleurs / Guildes unifiées, Maraudeurs (passé), Cavaliers d’Apocalypse (passé), XSE.',
-  'Famille et proches':'Rogue (épouse / romance emblématique), Bella Donna Boudreaux (ex-épouse), Jean-Luc LeBeau (père adoptif, décédé).'
- }],
- ['Polaris', 'Californie du Nord (probable)', -122.4, 40.6, 'polaris.webp',{
-  'Identité civile':'Lorna Dane',
-  'Lieu de naissance':'Inconnu, sans doute au nord de la Californie, États-Unis',
-  'Pouvoir mutant':'Elle peut manipuler les champs magnétiques, modifier les métaux à un niveau moléculaire et générer des champs de force. Elle possède également la capacité de voler.',
-  'Alias et surnoms':'Magnétrix, M-2, Pestilence (Cavalier d’Apocalypse), Polarity (futur alternatif)',
-  'Créateurs':'Arnold Drake et Jim Steranko (X-Men nº 49, octobre 1968)',
-  'Physique':'1,74 m, cheveux verts et yeux verts.',
-  'Affiliations':'Facteur X, X-Factor Investigations, Starjammers, X-Men, Cavaliers d’Apocalypse, Acolytes, Maraudeurs (alors possédée par Malice), la Promesse, les Douze.',
-  'Famille et proches':'Alex Summers (romance emblématique), Magnéto (père).'
- }],
- ['Wolverine', 'Alberta', -114.5, 54.5, 'wolverine.webp',{
-  'Identité civile':'James Howlett, surnommé Logan',
-  'Lieu de naissance':'Alberta, Canada',
-  'Pouvoir mutant':'Wolverine possède six griffes osseuses rétractables (trois par main). Son squelette a été lié à l’adamantium par le programme Arme X, le rendant quasi indestructible. Il possède des sens surdéveloppés et une capacité de régénération rapide face aux blessures.',
-  'Alias et surnoms':'Serval (dans les anciennes traductions françaises), Arme X, « Patch », le Borgne',
-  'Créateurs':'Roy Thomas, Len Wein et John Romita Sr (Incredible Hulk nº 180, octobre 1974)',
-  'Physique':'1,60 m, cheveux noirs.',
-  'Affiliations':'X-Men, New Avengers, division Alpha / projets d’opérations secrètes.',
-  'Famille et proches':'Mariko Yashida (épouse), Laura Kinney / X-23 (fille), Jean Grey (romance emblématique), Ororo Munroe (amie).'
- }]
+  [
+    "Cyclope",
+    "Anchorage",
+    -149.9003,
+    61.2181,
+    "cyclope.webp",
+    {
+      "Identité civile": "Scott Summers.",
+      "Lieu de naissance": "Anchorage, Alaska, États-Unis.",
+      "Pouvoir mutant": "Il peut absorber l’énergie ambiante, notamment solaire, et la convertir en puissantes rafales optiques de force concussive capables de pulvériser des obstacles. Incapable de contrôler naturellement l’émission de ses rayons, il doit porter des lunettes ou une visière en quartz-rubis. Il possède également un sens exceptionnel de la géométrie spatiale lui permettant de calculer instinctivement les trajectoires et les ricochets de ses rafales. Il est immunisé contre les pouvoirs de son frère Havok.",
+      "Alias et surnoms": "Slim, Éric le Rouge, Slym Dayspring, Muté n°007, Phénix, Phénix Noir, Capitaine-commandant de Krakoa.",
+      "Créateurs": "Stan Lee et Jack Kirby (X-Men n°1, septembre 1963).",
+      "Physique": "1,85 m, cheveux bruns et yeux marron (rouges et luminescents lorsqu’il utilise ses pouvoirs).",
+      "Affiliations": "X-Men (membre fondateur et chef emblématique), Facteur X (membre fondateur et chef), X-Terminators, les Douze, X-Men Blue (chef), Équipe d’Extinction (fondateur et chef), les Cinq Phénix, Révolution mutante, Champions (version adolescente), Institut Xavier (ancien codirecteur), Grands Capitaines de Krakoa.",
+      "Famille et proches": "Christopher Summers, alias Corsaire (père), Katherine Anne Summers (mère), Alex Summers, alias Havok (frère cadet), Gabriel Summers, alias Vulcain (frère cadet), Adam-X (demi-frère), Madelyne Pryor (première épouse), Jean Grey (épouse et amour emblématique), Emma Frost (ancienne compagne), Colleen Wing et Lee Forrester (anciennes romances), Nathan Summers alias Cable (fils), Rachel Summers (fille issue d’un futur alternatif), Nate Grey, alias X-Man (fils génétique issu d’une réalité alternative), Stryfe (clone de son fils), Hope Summers (petite-fille adoptive), Charles Xavier (mentor et figure paternelle), Wolverine (ami et rival)."
+    }
+  ],
+  [
+    "Havok",
+    "Honolulu",
+    -157.8583,
+    21.3069,
+    "havok.webp",
+    {
+      "Identité civile": "Alexander « Alex » Summers.",
+      "Lieu de naissance": "Honolulu, Hawaï, États-Unis.",
+      "Pouvoir mutant": "Il peut absorber les radiations cosmiques environnantes, les stocker dans les cellules de son corps et les convertir en puissantes rafales de plasma capables de désintégrer la matière ou de provoquer des ondes de choc. Il peut projeter cette énergie depuis toutes les parties de son corps, principalement ses mains et son torse. Il est également immunisé contre les rafales optiques de son frère Cyclope.",
+      "Alias et surnoms": "Alex Blanding, Mutant X, Magistrat Summers, Prince Gobelin (Goblin Prince), Tron.",
+      "Créateurs": "Arnold Drake et Don Heck (X-Men n°54, mars 1969). Première apparition sous l’identité de Havok dans X-Men n°58, juillet 1969, par Roy Thomas et Neal Adams.",
+      "Physique": "1,83 m, cheveux blonds et yeux bleus.",
+      "Affiliations": "X-Men, Magistrats de Genosha (sous conditionnement mental), Facteur X (ancien chef), Confrérie des mutants (infiltré), les Six (réalité alternative), Starjammers (ancien chef), X-Factor Investigations, Uncanny Avengers (membre fondateur et ancien chef), Hellions.",
+      "Famille et proches": "Christopher Summers, alias Corsaire (père), Katherine Anne Summers (mère), Scott Summers, alias Cyclope (frère aîné), Gabriel Summers, alias Vulcain (frère cadet), Adam-X (demi-frère), Andrew et Mme Blanding (parents adoptifs), Haley Blanding (sœur adoptive), Jean Grey (belle-sœur), Cable (neveu), Rachel Summers (nièce issue d’un futur alternatif), Lorna Dane, alias Polaris (romance emblématique), Madelyne Pryor (ancienne belle-sœur et amante), Janet Van Dyne, alias la Guêpe (ancienne compagne), Katie Summers (fille avec la Guêpe dans une chronologie effacée)."
+    }
+  ],
+  [
+    "Beast",
+    "Dunfee · Illinois (approx.)",
+    -89.2,
+    40.0,
+    "beast.webp",
+    {
+      "Identité civile": "Henry Phillip « Hank » McCoy.",
+      "Lieu de naissance": "Dunfee, Illinois, États-Unis.",
+      "Pouvoir mutant": "Il possède une force, une agilité, une endurance, une souplesse et des réflexes surhumains. Ses sens sont particulièrement développés et il dispose de griffes acérées, de canines puissantes et d’une capacité de guérison accélérée. Ses mutations successives lui ont conféré une apparence tantôt simiesque, tantôt féline. Il possède également une intelligence exceptionnelle, notamment en génétique, en biochimie et en médecine.",
+      "Alias et surnoms": "Beast, Le Fauve (VF), Hank, le Fauve bondissant (Bouncing Beast), Blue Boy, Dr McCoy.",
+      "Créateurs": "Stan Lee et Jack Kirby (X-Men n°1, septembre 1963). Gerry Conway et Tom Sutton pour sa première transformation en créature velue (Amazing Adventures n°11, mars 1972).",
+      "Physique": "1,80 m, cheveux bleu-noir (initialement bruns) et yeux bleus. Corps massif et musclé recouvert d’une fourrure bleue, mains et pieds surdimensionnés, oreilles pointues, griffes et canines développées.",
+      "Affiliations": "X-Men (membre fondateur), Avengers, Défenseurs, Nouveaux Défenseurs, Facteur X (membre fondateur), X-Terminators, Club X, S.W.O.R.D., Avengers secrets, Illuminati, X-Force (ancien directeur), Institut Xavier, école Jean Grey.",
+      "Famille et proches": "Norton McCoy (père), Edna McCoy (mère), Sadie McCoy (grand-mère), Robert McCoy (oncle), Vera Cantor (ancienne petite amie), Trish Tilby (ancienne compagne), Abigail Brand (romance emblématique), Simon Williams, alias Wonder Man (meilleur ami), Bobby Drake, alias Iceberg (ami proche), Charles Xavier (mentor), le Fauve Noir (double issu de l’Ère d’Apocalypse)."
+    }
+  ],
+  [
+    "Phénix",
+    "Annandale-on-Hudson",
+    -73.91,
+    42.03,
+    "phenix.webp",
+    {
+      "Identité civile": "Jean Elaine Grey-Summers.",
+      "Lieu de naissance": "Annandale-on-Hudson, État de New York, États-Unis.",
+      "Pouvoir mutant": "Télépathe de niveau Oméga, elle peut lire et contrôler les pensées, modifier les souvenirs, créer des illusions psychiques et projeter sa conscience sur le plan astral. Elle possède également de puissants pouvoirs télékinétiques lui permettant de déplacer la matière, de générer des champs de force et de voler. Son union avec la Force Phénix décuple ses capacités et lui confère des pouvoirs cosmiques, notamment la manipulation de la matière et de l’énergie ainsi que la capacité de ressusciter.",
+      "Alias et surnoms": "Strange Girl (Marvel Girl), Phénix, Phénix Noir, Phénix Blanc de la Couronne, Reine Noire du Club des Damnés, Redd Dayspring, Jeannie.",
+      "Créateurs": "Stan Lee et Jack Kirby (X-Men n°1, septembre 1963).",
+      "Physique": "1,68 m, cheveux roux et yeux verts.",
+      "Affiliations": "X-Men (membre fondatrice), Facteur X (membre fondatrice), X-Terminators, X-Men Gold, X-Men Red (fondatrice et cheffe), les Douze, Conseil silencieux de Krakoa, X-Force, Institut Xavier (ancienne directrice).",
+      "Famille et proches": "John Grey (père), Elaine Grey (mère), Sara Grey-Bailey (sœur), Scott Summers, alias Cyclope (époux), Madelyne Pryor (clone), Nathan Summers, alias Cable (beau-fils et fils adoptif), Rachel Summers (fille issue d’un futur alternatif), Nate Grey, alias X-Man (fils génétique issu d’une réalité alternative), Wolverine (amour emblématique), Tornade (meilleure amie), Charles Xavier (mentor), Annie Richardson (amie d’enfance décédée)."
+    }
+  ],
+  [
+    "Gambit",
+    "La Nouvelle-Orléans",
+    -90.0715,
+    29.9511,
+    "gambit.webp",
+    {
+      "Identité civile": "Rémy Étienne LeBeau.",
+      "Lieu de naissance": "La Nouvelle-Orléans, Louisiane, États-Unis.",
+      "Pouvoir mutant": "Il peut convertir l’énergie potentielle des objets qu’il touche en énergie cinétique, les transformant en projectiles explosifs. Il utilise principalement des cartes à jouer à cet effet. Il possède également une agilité, une souplesse et des réflexes surhumains, ainsi qu’un charme hypnotique lui permettant d’influencer subtilement les autres. L’énergie qui parcourt son corps lui confère une certaine résistance aux intrusions télépathiques.",
+      "Alias et surnoms": "Le Diable Blanc, le Cajun, Mort (Cavalier d’Apocalypse), Robert Lord, le Nouveau Soleil (réalité alternative).",
+      "Créateurs": "Chris Claremont et Jim Lee (X-Men Annual n°14, juillet 1990, première apparition majeure dans Uncanny X-Men n°266, août 1990).",
+      "Physique": "1,88 m, cheveux châtains aux reflets roux et yeux aux iris rouges sur fond noir.",
+      "Affiliations": "Guilde des voleurs de La Nouvelle-Orléans, Guilde internationale des voleurs (ancien chef), Maraudeurs, X-Men, X-Treme X-Men, Cavaliers d’Apocalypse, X-Factor (Serval Industries), X-Men Red, Excalibur, Chevaliers de X.",
+      "Famille et proches": "Jean-Luc LeBeau (père adoptif), Henri LeBeau (frère adoptif), Tante Mattie (figure maternelle), Bella Donna Boudreaux (ancienne épouse), Anna Marie, alias Malicia (épouse et romance emblématique), Mystique et Destinée (belles-mères), Tornade (amie proche), Wolverine (ami et rival), Laura Kinney (protégée), Mister Sinistre (ancien employeur et manipulateur)."
+    }
+  ],
+  [
+    "Polaris",
+    "Californie du Nord (probable)",
+    -122.4,
+    40.6,
+    "polaris.webp",
+    {
+      "Identité civile": "Lorna Sally Dane.",
+      "Lieu de naissance": "Inconnu, probablement le nord de la Californie, États-Unis.",
+      "Pouvoir mutant": "Elle peut manipuler les champs magnétiques, modifier la structure des métaux à un niveau moléculaire, projeter des rafales d’énergie électromagnétique et générer des champs de force. Elle possède également la capacité de voler. Une mutation secondaire lui a temporairement permis d’absorber les émotions négatives environnantes pour accroître sa taille, sa force et sa résistance physique.",
+      "Alias et surnoms": "Magnétrix, M-2, Magnéto la Seconde, Magnéta, Malice (alors possédée par cette dernière), Pestilence (Cavalier d’Apocalypse), Polarity (futur alternatif).",
+      "Créateurs": "Arnold Drake et Jim Steranko (X-Men n°49, octobre 1968).",
+      "Physique": "1,74 m, cheveux verts et yeux verts.",
+      "Affiliations": "X-Men, Facteur X, X-Factor Investigations, X-Factor (Serval Industries, ancienne cheffe), Starjammers, Cavaliers d’Apocalypse, Acolytes, Maraudeurs (alors possédée par Malice), la Promesse, les Douze, X-Factor de Krakoa.",
+      "Famille et proches": "Max Eisenhardt, alias Magnéto (père biologique), Suzanna (mère décédée), Arnold (père légal décédé), M. et Mme Dane (oncle et tante, parents adoptifs), Anya Eisenhardt (demi-sœur décédée), Zaladane (sœur présumée), la Sorcière Rouge et Vif-Argent (longtemps considérés comme ses demi-sœur et demi-frère), Alex Summers, alias Havok (ancien fiancé et romance emblématique), Bobby Drake, alias Iceberg (ancienne romance), Jean Grey (amie proche)."
+    }
+  ],
+  [
+    "Wolverine",
+    "Cold Lake · environs",
+    -110.2,
+    54.46,
+    "wolverine.webp",
+    {
+      "Identité civile": "James Howlett, plus connu sous le nom de Logan.",
+      "Lieu de naissance": "Domaine des Howlett, près de Cold Lake, Alberta, Canada.",
+      "Pouvoir mutant": "Il possède un facteur autoguérisseur lui permettant de régénérer ses tissus, de résister aux maladies et aux poisons et de ralentir considérablement son vieillissement. Il dispose également de sens hyperdéveloppés, d'une force, d'une endurance et de réflexes surhumains, ainsi que de trois griffes osseuses rétractables dans chaque avant-bras. Son squelette et ses griffes ont été recouverts d'adamantium dans le cadre du programme Arme X.",
+      "Alias et surnoms": "Logan, Serval (VF), Arme X, le Borgne (Patch), le Griffu, le Canucklehead, Emilio Garra, Mort (Cavalier d'Apocalypse), Old Man Logan (futur alternatif).",
+      "Créateurs": "Len Wein, John Romita Sr. et Herb Trimpe (The Incredible Hulk n°180, octobre 1974, première apparition complète dans le n°181, novembre 1974).",
+      "Physique": "1,60 m, cheveux noirs et yeux bleus. Carrure trapue et musclée, pilosité abondante et favoris caractéristiques.",
+      "Affiliations": "Armée canadienne, Équipe X, Arme X, Département H, Division Alpha, X-Men, Cavaliers d'Apocalypse, la Main (sous contrôle mental), Nouveaux Avengers, Avengers, X-Force (ancien chef), Uncanny X-Force, Quatre Fantastiques (équipe de remplacement), Savage Avengers, école Jean Grey (cofondateur et directeur).",
+      "Famille et proches": "Thomas Logan (père biologique), Elizabeth Howlett (mère), John Howlett Sr. (père légal), Dog Logan (demi-frère), John Howlett Jr. (demi-frère), Itsu (épouse décédée), Akihiro, alias Daken (fils), Laura Kinney, alias X-23 (fille biologique), Amiko Kobayashi (fille adoptive), Mariko Yashida (ancienne fiancée), Silver Fox (ancienne compagne), Jean Grey (amour emblématique), Tornade (ancienne amante), Hercule (ami), Diablo (meilleur ami), Colossus (ami proche), Kitty Pryde et Jubilé (protégées), Dents-de-Sabre (ennemi juré)."
+    }
+  ],
+  [
+    "Storm",
+    "Harlem",
+    -73.95,
+    40.81,
+    "storm.webp",
+    {
+      "Identité civile": "Ororo Munroe.",
+      "Lieu de naissance": "Harlem, New York, États-Unis.",
+      "Pouvoir mutant": "Mutante de niveau Oméga, elle peut contrôler les phénomènes météorologiques, manipuler les vents, la température, l'humidité et la pression atmosphérique. Elle peut provoquer des orages, des tornades, des blizzards et des ouragans, projeter des éclairs et voler en maîtrisant les courants aériens.",
+      "Alias et surnoms": "Storm, Tornade (VF), la Chevaucheuse des vents, la Déesse des tempêtes, Beauté, Reine du Wakanda, Régente de Sol, Hadari Yao, Bloodstorm (réalité alternative).",
+      "Créateurs": "Len Wein et Dave Cockrum (Giant-Size X-Men n°1, mai 1975).",
+      "Physique": "1,80 m, cheveux blancs et yeux bleus (devenant entièrement blancs lorsqu'elle utilise ses pouvoirs).",
+      "Affiliations": "X-Men, Morlocks (ancienne cheffe), X-Treme X-Men, X.S.E. (X-Treme Sanctions Executive), Quatre Fantastiques, Avengers, Ligue des Justiciers mutants (X-Men Red), Maraudeurs, Conseil silencieux de Krakoa, Grand Cercle d'Arakko, Confrérie d'Arakko.",
+      "Famille et proches": "David Munroe (père, décédé), N'Daré Munroe (mère, décédée), Ashake (ancêtre), T'Challa, la Panthère noire (ancien époux), Forge (romance emblématique), Wolverine (ancien amant), Jean Grey (meilleure amie), Kitty Pryde (protégée et petite sœur de cœur), Yukio (amie proche), Achmed El-Gibar (mentor durant son enfance)."
+    }
+  ],
+  [
+    "Forge",
+    "Ouest américain (approx.)",
+    -112,
+    44,
+    "forge.webp",
+    {
+      "Identité civile": "Inconnue (Daniel Lone Eagle selon les notes originales de Chris Claremont, nom non officialisé dans les comics de la Terre-616). uncannyxmen.net",
+      "Lieu de naissance": "Inconnu, probablement dans l’Ouest américain, États-Unis.",
+      "Pouvoir mutant": "Il possède un génie inventif intuitif lui permettant de concevoir, de fabriquer et de réparer des dispositifs technologiques extrêmement complexes, parfois sans en comprendre consciemment le fonctionnement. Il maîtrise également la magie chamanique cheyenne, indépendamment de sa mutation.",
+      "Alias et surnoms": "Le Faiseur, Cheyenne.",
+      "Créateurs": "Chris Claremont et John Romita Jr. (Uncanny X-Men n°184, août 1984).",
+      "Physique": "1,83 m, cheveux noirs et yeux marron. Sa main droite et sa jambe droite sont remplacées par des prothèses cybernétiques.",
+      "Affiliations": "X-Men, Facteur X (ancien chef), X-Force (chef), Maraudeurs, Résistance mutante (Mutant Underground), armée américaine, département de la Défense des États-Unis.",
+      "Famille et proches": "Ororo Munroe (romance emblématique), Mystique (ancienne liaison), Nazé (mentor et maître chaman), Sean Cassidy, le Hurleur (ami et ancien partenaire)."
+    }
+  ],
+  [
+    "Banshee",
+    "Comté de Mayo",
+    -9.4,
+    53.9,
+    "banshee.webp",
+    {
+      "Identité civile": "Sean Cassidy.",
+      "Lieu de naissance": "Château Cassidy (Cassidy Keep), comté de Mayo, Irlande.",
+      "Pouvoir mutant": "Il peut produire un cri sonique d'une puissance et d'une fréquence variables, capable de pulvériser la matière, de provoquer des vertiges ou de faire perdre connaissance à ses adversaires. Il peut également utiliser ses ondes sonores pour voler, créer des boucliers acoustiques et se repérer par écholocation. Il possède une ouïe surhumaine.",
+      "Alias et surnoms": "Banshee, Le Hurleur (VF), le Fantôme, Mort (Cavalier d'Apocalypse), Vox Ignis (héraut de l'Étincelle).",
+      "Créateurs": "Roy Thomas et Werner Roth (X-Men n°28, janvier 1967).",
+      "Physique": "1,83 m, cheveux roux et yeux verts.",
+      "Affiliations": "Interpol, police de New York, Facteur Trois (sous la contrainte), X-Men, X-Men de l'île de Muir, Génération X (cofondateur et mentor), X-Corps (fondateur et chef), Cavaliers d'Apocalypse, Front de libération mutant, Secret X-Men.",
+      "Famille et proches": "Maeve Rourke Cassidy (épouse décédée), Theresa Rourke Cassidy, alias Sirène (fille), Black Tom Cassidy (cousin et rival), Moira MacTaggert (romance emblématique), Emma Frost (codirectrice de l'Académie du Massachusetts), Forge (ami et ancien partenaire)."
+    }
+  ],
+  [
+    "Nightcrawler",
+    "Alpes bavaroises",
+    11.1,
+    47.5,
+    "nightcrawler.webp",
+    {
+      "Identité civile": "Kurt Wagner.",
+      "Lieu de naissance": "Alpes bavaroises, Bavière, Allemagne.",
+      "Pouvoir mutant": "Il peut se téléporter en traversant brièvement une autre dimension, laissant derrière lui un nuage de fumée à l’odeur de soufre. Il peut également téléporter des personnes et des objets avec lui. Il possède une agilité et des réflexes exceptionnels, une vision nocturne, une queue préhensile et la capacité d’adhérer aux surfaces ainsi que de se fondre dans les ombres.",
+      "Alias et surnoms": "Nightcrawler, Diablo (VF), l’Elfe, l’Elfe bleu, Fuzzy Elf, Gainsborough, Spider-Man (Uncanny Spider-Man).",
+      "Créateurs": "Len Wein et Dave Cockrum (Giant-Size X-Men n°1, mai 1975).",
+      "Physique": "1,75 m, cheveux bleu-noir et yeux jaunes luminescents sans pupilles apparentes. Corps recouvert d’une fine fourrure bleu indigo, oreilles pointues, canines développées, trois doigts à chaque main, deux orteils à chaque pied et une queue préhensile terminée en pointe.",
+      "Affiliations": "Cirque ambulant de Munich, X-Men, Excalibur (cofondateur et ancien chef), X-Treme X-Men, X-Men de l’île de Muir, X-Men Red, Conseil silencieux de Krakoa, Légion de X (cofondateur et chef).",
+      "Famille et proches": "Mystique (père biologique), Destinée (mère biologique), Margali Szardos (mère adoptive), Stefan Szardos (frère adoptif), Amanda Sefton (sœur adoptive et romance emblématique), Malicia (sœur adoptive), Graydon Creed (demi-frère), Nocturne (fille issue d’une réalité alternative), Rachel Summers (ancienne compagne), Wolverine (meilleur ami), Colossus et Kitty Pryde (amis proches).",
+      "Précision": "Dans X-Men Blue: Origins n°1 (2023), il est révélé que Mystique a conçu Kurt sous une apparence masculine avec Destinée, qui lui a donné naissance. Azazel, longtemps considéré comme son père biologique, a servi de modèle génétique à Mystique."
+    }
+  ],
+  [
+    "Magneto",
+    "Allemagne (approx.)",
+    10.45,
+    51.16,
+    "magneto.webp",
+    {
+      "Identité civile": "Max Eisenhardt, plus connu sous le nom d’Erik Magnus Lehnsherr.",
+      "Lieu de naissance": "Allemagne.",
+      "Pouvoir mutant": "Mutant de niveau Oméga, il peut générer et manipuler les champs magnétiques, contrôler les métaux à l’échelle moléculaire et agir sur le champ magnétique terrestre. Il peut également créer de puissants champs de force, projeter des rafales d’énergie électromagnétique, provoquer des impulsions électromagnétiques et voler. Sa maîtrise du magnétisme lui permet aussi de manipuler certains éléments métalliques présents dans les organismes vivants.",
+      "Alias et surnoms": "Magneto, Magnus, Erik Magnus Lehnsherr, le Maître du magnétisme, Éric le Rouge, Michael Xavier, le Roi Blanc, le Roi Gris, le Créateur, le Pèlerin Blanc, prisonnier n°214782.",
+      "Créateurs": "Stan Lee et Jack Kirby (X-Men n°1, septembre 1963).",
+      "Physique": "1,88 m, cheveux argentés et yeux bleu-gris.",
+      "Affiliations": "Confrérie des mauvais mutants (fondateur et chef), Mutés du Pays sauvage (fondateur et chef), X-Men, Nouveaux Mutants (ancien mentor), Club des Damnés, Acolytes (chef), les Douze, Excalibur, Genosha (ancien souverain), Institut Xavier (ancien directeur), Conseil silencieux de Krakoa (membre fondateur), Grand Cercle d’Arakko, Confrérie d’Arakko.",
+      "Famille et proches": "Jakob Eisenhardt (père), Edie Eisenhardt (mère), Ruth Eisenhardt (sœur), Magda (épouse présumée décédée), Anya Eisenhardt (fille décédée), Lorna Dane, alias Polaris (fille biologique), Suzanna (ancienne amante et mère de Lorna), Wanda Maximoff, alias la Sorcière Rouge, et Pietro Maximoff, alias Vif-Argent (longtemps considérés comme ses enfants biologiques), Joseph (clone), Malicia (ancienne romance), Charles Xavier (meilleur ami et rival idéologique), Tornade (amie et alliée), Cyclope (allié et ancien adversaire)."
+    }
+  ],
+  [
+    "Archangel",
+    "Centerport",
+    -73.37,
+    40.89,
+    "archangel.webp",
+    {
+      "Identité civile": "Warren Kenneth Worthington III.",
+      "Lieu de naissance": "Centerport, Long Island, État de New York, États-Unis.",
+      "Pouvoir mutant": "Il possède une paire d’ailes naturelles lui permettant de voler à grande vitesse, ainsi qu’une physiologie adaptée au vol, une vue exceptionnelle et une résistance accrue au froid et au manque d’oxygène. Une mutation secondaire confère à son sang des propriétés régénératrices et curatives. À la suite de sa transformation par Apocalypse, il acquiert des ailes métalliques techno-organiques capables de projeter des plumes tranchantes imprégnées d’une neurotoxine paralysante.",
+      "Alias et surnoms": "Angel, l’Ange, l’Ange Vengeur (Avenging Angel), Mort (Cavalier d’Apocalypse), Archangel, l’Ange Noir (Dark Angel).",
+      "Créateurs": "Stan Lee et Jack Kirby (X-Men n°1, septembre 1963). Louise Simonson et Walt Simonson pour sa transformation en Cavalier de la Mort (X-Factor n°23, décembre 1987). Il adopte le nom d’Archangel dans X-Factor n°38, mars 1989.",
+      "Physique": "1,83 m, cheveux blonds et yeux bleus. Grandes ailes recouvertes de plumes blanches sous son apparence d’Angel, peau bleue et ailes métalliques sous celle d’Archangel.",
+      "Affiliations": "X-Men (membre fondateur), Champions de Los Angeles (membre fondateur), Défenseurs, Nouveaux Défenseurs, Facteur X (membre fondateur), X-Terminators, Cavaliers d’Apocalypse, Club des Damnés, X-Force, Uncanny X-Force, Mutants sans frontières, X-Corporation (codirecteur).",
+      "Famille et proches": "Warren Worthington Jr. (père), Kathryn Worthington (mère), Burtram Worthington (oncle et ennemi), Uriel et Eimin, les Jumeaux de l’Apocalypse (enfants issus de sa relation avec Pestilence), Candy Southern (premier grand amour), Betsy Braddock, alias Psylocke (romance emblématique), Charlotte Jones (ancienne compagne), Paige Guthrie, alias Husk (ancienne compagne), Bobby Drake et Hank McCoy (amis proches), Charles Xavier (mentor), Apocalypse (ancien maître et ennemi juré)."
+    }
+  ],
+  [
+    "Multiple Man",
+    "Los Alamos",
+    -106.3,
+    35.88,
+    "multiple-man.webp",
+    {
+      "Identité civile": "James Arthur « Jamie » Madrox.",
+      "Lieu de naissance": "Los Alamos, Nouveau-Mexique, États-Unis.",
+      "Pouvoir mutant": "Il peut créer des doubles de lui-même en absorbant l’énergie cinétique produite par un choc physique, même aussi léger qu’un claquement de doigts. Chaque double possède une conscience indépendante et peut à son tour se dupliquer. Lorsqu’il réabsorbe ses doubles, il acquiert leurs souvenirs, leurs connaissances et leurs compétences, mais également leurs blessures et leurs traumatismes. Certains doubles développent une personnalité propre et peuvent mener une existence autonome.",
+      "Alias et surnoms": "Multiple Man, Madrox, Jamie, John Maddox (double devenu pasteur), Cortex (double transformé en cyborg).",
+      "Créateurs": "Len Wein, Chris Claremont et John Buscema (Giant-Size Fantastic Four n°4, février 1975).",
+      "Physique": "1,80 m, cheveux châtains et yeux bleus.",
+      "Affiliations": "Personnel de l’île de Muir, X-Men de l’île de Muir, les Égarés (par l’intermédiaire d’un double), Nasty Boys (double), Facteur X, X-Corps, X-Corporation (Paris), XXX Investigations (fondateur), X-Factor Investigations (fondateur et chef), X-Men, X-Corp.",
+      "Famille et proches": "Daniel Madrox (père), Joan Madrox (mère), Layla Miller (épouse), David Madrox (fils), Theresa Cassidy, alias Sirène (ancienne fiancée), Sean Madrox (fils d’un de ses doubles et de Sirène, involontairement réabsorbé), Monet Saint-Croix (ancienne liaison), Guido Carosella, alias Strong Guy (meilleur ami), Rahne Sinclair, alias Félina (amie proche), Moira MacTaggert (mentor et figure maternelle), Charles Xavier (mentor)."
+    }
+  ],
+  [
+    "Strong Guy",
+    "Rhinebeck",
+    -73.91,
+    41.93,
+    "strong-guy.webp",
+    {
+      "Identité civile": "Guido Carosella.",
+      "Lieu de naissance": "Rhinebeck, État de New York, États-Unis.",
+      "Pouvoir mutant": "Il peut absorber l’énergie cinétique produite par les impacts physiques et la convertir en masse musculaire, augmentant temporairement sa force et sa résistance. Il doit rapidement évacuer l’énergie accumulée, généralement en portant des coups, sous peine de subir des déformations physiques irréversibles. Sa mutation lui occasionne également des douleurs chroniques qu’il dissimule derrière son humour.",
+      "Alias et surnoms": "Strong Guy, Malabar (VF), Captain Capitalisme, Seigneur des Enfers.",
+      "Créateurs": "Chris Claremont et Bill Sienkiewicz (The New Mutants n°23, janvier 1985). Première apparition sous l’identité de Malabar dans X-Factor n°72, novembre 1991, par Peter David et Larry Stroman.",
+      "Physique": "2,13 m, cheveux blond platine et yeux bleus. Musculature hypertrophiée, torse et bras démesurés par rapport au reste du corps, coiffure en crête et lunettes rondes caractéristiques.",
+      "Affiliations": "Garde du corps de Lila Cheney, Facteur X, combattants de l’Arène, XXX Investigations, X-Factor Investigations, Nouveaux Mutants, X-Men, seigneurs des Enfers.",
+      "Famille et proches": "Parents non identifiés (décédés), Louis Carosella (oncle), Lois Carosella (tante), Anthony Carosella (cousin), Monet Saint-Croix, alias M (ancienne romance), Lila Cheney (amie et ancienne employeuse), Jamie Madrox, alias l’Homme-Multiple (meilleur ami), Rahne Sinclair, alias Félina (amie et ancienne coéquipière), Alex Summers, alias Havok (ami et ancien chef)."
+    }
+  ]
 ]
 document.querySelector('.status').textContent=people.length+' personnages'
 directory.querySelector('.small').textContent='Les '+people.length+' personnages'
@@ -94,6 +280,10 @@ function leave(){clearTimeout(timer);if(!lock)timer=setTimeout(hide,420)}
 bio.onmouseenter=()=>clearTimeout(timer);bio.onmouseleave=leave
 people.forEach(([name,city,a,b],i)=>{
  let el=document.createElement('button');el.className='pin';el.style.cssText='left:0;top:0;will-change:transform';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&directory.hidden&&e.pointerType==='mouse')show(i,false)};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
+})
+people.map(([name,city,a,b],i)=>({name,city,a,b,i}))
+ .sort((a,b)=>a.name.localeCompare(b.name,"fr",{sensitivity:"base"}))
+ .forEach(({name,city,a,b,i})=>{
  let item=document.createElement('button');item.innerHTML=name+'<small>'+city+'</small>';item.onclick=()=>{lon=a;lat=b;flush();show(i,true)};directory.append(item)
 })
 
@@ -144,13 +334,22 @@ function draw(){
   c.lineWidth=.95
   c.stroke()
  }
+ const placed=[]
  const d=Math.PI/180
  people.forEach(([, ,a,b],i)=>{
   const el=pins.children[i]
   const behind=Math.sin(lat*d)*Math.sin(b*d)+Math.cos(lat*d)*Math.cos(b*d)*Math.cos((lon-a)*d)<.035
   if(el.hidden!==behind) el.hidden=behind
   if(behind)return
-  const [u,v]=proj([a,b])
+  let [u,v]=proj([a,b])
+  // Décaler uniquement les boutons qui se chevauchent à cette échelle.
+  const ox=u,oy=v
+  for(let n=1;placed.some(([x,y])=>Math.abs(x-u)<32 && Math.abs(y-v)<32);n++){
+   const radius=34*Math.ceil(n/8)
+   u=ox+radius*Math.cos(n*Math.PI/4)
+   v=oy+radius*Math.sin(n*Math.PI/4)
+  }
+  placed.push([u,v])
   el.style.transform='translate3d('+(u-16)+'px,'+(v-16)+'px,0)'
  })
 }
