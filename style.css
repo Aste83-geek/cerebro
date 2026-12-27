@@ -50,17 +50,16 @@ body{background-size:auto 100%}
 #bio .round{position:sticky;top:0;background:#09253c;z-index:1}
 .profile{display:flex;align-items:center;gap:18px;background:radial-gradient(circle at 17% 50%,#10609588,transparent 47%);border-bottom:1px solid #609fc45c;padding-bottom:12px}
 .profile img{width:34%;height:clamp(120px,22vh,185px);object-fit:contain}
-.profile h2{font-size:clamp(25px,3vw,34px);margin:4px 0}
+.profile h2{font-size:clamp(25px,3vw,34px);margin:4px 0;white-space:nowrap;overflow-wrap:normal}
 #bio dl{margin:0}
 #bio dt{color:#7ceaff;font-size:13px;margin:14px 0 3px}
 #bio dd{margin:0;color:#e3effa;line-height:1.45}
 @media(max-width:480px){#bio{padding:14px;max-height:82dvh}.profile{gap:10px}}
-.profile>div{min-width:0;overflow-wrap:anywhere}
-#directory small{text-align:right}
+#directory small{white-space:normal;text-align:right}
 #directory{max-height:min(70dvh,calc(96dvh - 66px))}
 
 footer{bottom:0;padding-bottom:12px;flex-wrap:wrap}
 .notice{width:100%;text-align:center;font:12px/1.4 sans-serif;color:#b9cede;text-shadow:0 1px 3px #010912}
-.profile>div{min-width:0;overflow-wrap:anywhere}
-#directory button{gap:10px;text-align:left;height:auto;min-height:50px}
+.profile>div{flex:1;min-width:0;overflow-wrap:anywhere}
+#directory button{white-space:nowrap;gap:10px;text-align:left;height:auto;min-height:50px}
 @media(max-width:600px){footer{gap:8px}.profile h2{font-size:clamp(18px,5.5vw,25px)}}

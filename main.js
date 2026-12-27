@@ -262,6 +262,17 @@ const initialView=[-115,41]
 const c=earth.getContext('2d'),proj=geo.geoOrthographic(),path=geo.geoPath(proj,c),grid=geo.geoGraticule10()
 let land,w,h,r,x,y,lon=initialView[0],lat=initialView[1],z=1,drag,lock=false,timer,selected
 function hide(){clearTimeout(timer);bio.hidden=true;lock=false;selected?.classList.remove('active')}
+function fitName(){
+ const title=bio.querySelector("h2")
+ if(!title || bio.hidden)return
+ title.style.fontSize=""
+ const available=title.clientWidth
+ if(available && title.scrollWidth>available){
+  const size=parseFloat(getComputedStyle(title).fontSize)
+  title.style.fontSize=Math.floor(size*(available-2)/title.scrollWidth)+"px"
+ }
+}
+document.fonts.addEventListener("loadingdone",fitName)
 function show(i,pinned){
  hide();lock=pinned;directory.hidden=true
  const [name,city,a,b,portrait,fields]=people[i]
@@ -272,6 +283,7 @@ function show(i,pinned){
  bio.innerHTML=`<button aria-label="Fermer" class="round">×</button><div class="profile"><img src="${portrait}" alt="${name}"><div><div class="small">${city}</div><h2>${name}</h2></div></div><dl>${rows}</dl>`
  bio.scrollTop=0
  bio.firstChild.onclick=hide;bio.hidden=false
+ fitName()
  let [u,v]=proj([a,b]),bw=bio.offsetWidth
  bio.style.left=Math.max(8,Math.min(w-bw-8,u<w/2?u+18:u-bw-18))+'px'
  bio.style.top=Math.max(8,Math.min(h-bio.offsetHeight-10,v-bio.offsetHeight/2))+'px'
