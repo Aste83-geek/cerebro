@@ -142,7 +142,7 @@ const people=[
     44,
     "forge.webp",
     {
-      "Identité civile": "Inconnue (Daniel Lone Eagle selon les notes originales de Chris Claremont, nom non officialisé dans les comics de la Terre-616). uncannyxmen.net",
+      "Identité civile": "Inconnue (Daniel Lone Eagle selon les notes originales de Chris Claremont, nom non officialisé dans les comics de la Terre-616).",
       "Lieu de naissance": "Inconnu, probablement dans l’Ouest américain, États-Unis.",
       "Pouvoir mutant": "Il possède un génie inventif intuitif lui permettant de concevoir, de fabriquer et de réparer des dispositifs technologiques extrêmement complexes, parfois sans en comprendre consciemment le fonctionnement. Il maîtrise également la magie chamanique cheyenne, indépendamment de sa mutation.",
       "Alias et surnoms": "Le Faiseur, Cheyenne.",
