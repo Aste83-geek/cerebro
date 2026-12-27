@@ -284,7 +284,8 @@ function show(i,pinned){
  bio.scrollTop=0
  bio.firstChild.onclick=hide;bio.hidden=false
  fitName()
- let [u,v]=proj([a,b]),bw=bio.offsetWidth
+ const {left,top}=selected.getBoundingClientRect()
+ const u=left+16,v=top+16,bw=bio.offsetWidth
  bio.style.left=Math.max(8,Math.min(w-bw-8,u<w/2?u+18:u-bw-18))+'px'
  bio.style.top=Math.max(8,Math.min(h-bio.offsetHeight-10,v-bio.offsetHeight/2))+'px'
 }
@@ -319,6 +320,15 @@ function flush(){
  if(frame) cancelAnimationFrame(frame)
  draw()
 }
+const rad=Math.PI/180
+const fullDepth=Math.cos(45*rad),hideDepth=Math.cos(65*rad)
+// Directions fixes pour les sites très proches de New York et d’Allemagne.
+// Aucun déplacement en cascade quand un voisin disparaît.
+const offsets=new Map([
+ ['Phénix',[-12,-12]],['Strong Guy',[12,-12]],
+ ['Storm',[-12,12]],['Archangel',[12,12]],
+ ['Magneto',[0,-8]],['Nightcrawler',[0,8]]
+])
 function draw(){
  frame=0
  r=Math.min(w*.422,h*.343)*z
@@ -346,22 +356,25 @@ function draw(){
   c.lineWidth=.95
   c.stroke()
  }
- const placed=[]
- const d=Math.PI/180
- people.forEach(([, ,a,b],i)=>{
+ const sinLat=Math.sin(lat*rad),cosLat=Math.cos(lat*rad)
+ people.forEach(([name, ,a,b],i)=>{
   const el=pins.children[i]
-  const behind=Math.sin(lat*d)*Math.sin(b*d)+Math.cos(lat*d)*Math.cos(b*d)*Math.cos((lon-a)*d)<.035
-  if(el.hidden!==behind) el.hidden=behind
-  if(behind)return
+  const depth=sinLat*Math.sin(b*rad)+cosLat*Math.cos(b*rad)*Math.cos((lon-a)*rad)
+  const t=Math.max(0,Math.min(1,(depth-hideDepth)/(fullDepth-hideDepth)))
+  const opacity=t*t*(3-2*t)
+  el.hidden=t===0
+  if(el.hidden)return
+  el.style.opacity=opacity
+  el.disabled=opacity<.15
+  el.style.pointerEvents=el.disabled?'none':'auto'
   let [u,v]=proj([a,b])
-  // Décaler uniquement les boutons qui se chevauchent à cette échelle.
-  const ox=u,oy=v
-  for(let n=1;placed.some(([x,y])=>Math.abs(x-u)<32 && Math.abs(y-v)<32);n++){
-   const radius=34*Math.ceil(n/8)
-   u=ox+radius*Math.cos(n*Math.PI/4)
-   v=oy+radius*Math.sin(n*Math.PI/4)
+  const offset=offsets.get(name)
+  if(offset){
+   // Réduire l'écart près du bord et sur les petits écrans.
+   const scale=Math.min(1,r*.075)*opacity
+   u+=offset[0]*scale
+   v+=offset[1]*scale
   }
-  placed.push([u,v])
   el.style.transform='translate3d('+(u-16)+'px,'+(v-16)+'px,0)'
  })
 }
