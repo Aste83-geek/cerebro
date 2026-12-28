@@ -51,7 +51,7 @@ const people=[
     }
   ],
   [
-    "PHOENIX",
+    "Phoenix",
     "Annandale-on-Hudson",
     -73.91,
     42.03,
