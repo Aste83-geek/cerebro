@@ -1,6 +1,6 @@
 const people=[
   [
-    "Cyclope",
+    "Cyclops",
     "Anchorage",
     -149.9003,
     61.2181,
@@ -51,7 +51,7 @@ const people=[
     }
   ],
   [
-    "Phénix",
+    "PHOENIX",
     "Annandale-on-Hudson",
     -73.91,
     42.03,
@@ -254,6 +254,263 @@ const people=[
       "Affiliations": "Garde du corps de Lila Cheney, Facteur X, combattants de l’Arène, XXX Investigations, X-Factor Investigations, Nouveaux Mutants, X-Men, seigneurs des Enfers.",
       "Famille et proches": "Parents non identifiés (décédés), Louis Carosella (oncle), Lois Carosella (tante), Anthony Carosella (cousin), Monet Saint-Croix, alias M (ancienne romance), Lila Cheney (amie et ancienne employeuse), Jamie Madrox, alias l’Homme-Multiple (meilleur ami), Rahne Sinclair, alias Félina (amie et ancienne coéquipière), Alex Summers, alias Havok (ami et ancien chef)."
     }
+  ],
+  [
+    "Morph",
+    "États-Unis (approx.)",
+    -98.5,
+    39.8,
+    "morph.webp",
+    {
+      "Identité civile": "Kevin Sydney.",
+      "Lieu de naissance": "Inconnu, États-Unis.",
+      "Pouvoir mutant": "Il peut modifier sa structure moléculaire afin de reproduire l’apparence physique, la voix et les caractéristiques corporelles d’autres personnes. Il peut également modifier sa taille, sa corpulence et ses traits à volonté. Dans certaines réalités alternatives, ses capacités lui permettent de prendre des formes animales ou inanimées, d’étirer son corps et de reproduire certaines aptitudes physiques des individus qu’il imite.",
+      "Alias et surnoms": "Miméto, Changeling, Morph, Numéro Deux, John Askegren, Jack Bolton, Martina Johanssen, Werner Reiman, Charles Sage, Francisco Zerilli, Professeur X (identité empruntée).",
+      "Créateurs": "Roy Thomas et Werner Roth (X-Men n°35, août 1967).",
+      "Physique": "Apparence variable en raison de ses pouvoirs métamorphes. Sa version la plus emblématique possède une peau blanche, un crâne chauve, des yeux blancs sans pupilles et un visage aux traits peu marqués.",
+      "Affiliations": "Facteur Trois (ancien commandant en second), X-Men, X-Humed, Nouveaux Mutants (réalité alternative), Avengers (réalité alternative), Exilés (réalité alternative).",
+      "Famille et proches": "Famille biologique inconnue, Charles Xavier (mentor et allié), Wolverine (meilleur ami dans la série animée), Blink (amie proche au sein des Exilés), Mariko Yashida, alias Sunfire (amour non partagé dans la réalité des Exilés).",
+      "Précision": "Dans la continuité principale (Terre-616), Kevin Sydney est principalement connu sous le nom de Miméto (Changeling). Ses versions de l’Ère d’Apocalypse, des Exilés et de la série animée X-Men ’97 sont connues sous le nom de Morph. Un autre mutant de la Terre-616, Benjamin Deeds, porte également ce nom de code."
+    }
+  ],
+  [
+    "Omega Red",
+    "Russie (approx.)",
+    96,
+    62,
+    "omega-red.webp",
+    {
+      "Identité civile": "Arkady Gregorivich Rossovich.",
+      "Lieu de naissance": "Lieu inconnu en Russie, ancienne Union soviétique.",
+      "Pouvoir mutant": "Il sécrète des spores mortelles capables d’affaiblir ou de tuer les êtres vivants à proximité et peut absorber leur énergie vitale pour accroître sa puissance et régénérer son organisme. Les expériences soviétiques lui ont également conféré une force, une endurance et des réflexes surhumains, ainsi que deux tentacules rétractables en carbonadium implantés dans ses avant-bras. Ces derniers lui permettent de canaliser son pouvoir d’absorption et de saisir ses adversaires à distance.",
+      "Alias et surnoms": "Omega Red, Oméga Rouge, la Mort Rouge, Arkady Rossovich, Vasyliev Arkady.",
+      "Créateurs": "John Byrne et Jim Lee (X-Men vol. 2 n°4, janvier 1992).",
+      "Physique": "2,11 m, cheveux blonds et yeux rouges. Peau d’une blancheur extrême, musculature imposante, armure rouge et blanche, tentacules métalliques rétractables et symbole Oméga sur le front.",
+      "Affiliations": "KGB, programme soviétique des super-soldats, les Parvenus, la Main (ancien agent), mafia rouge (ancien chef), Weapon X-Force, Cavaliers du Salut, X-Force de Krakoa.",
+      "Famille et proches": "Famille biologique inconnue, Wolverine (ennemi juré), Dents-de-Sabre et Maverick (anciens adversaires de l’Équipe X), Matsu’o Tsurayaba (ancien employeur), Dracula (ancien maître et manipulateur), le Fauve (ancien supérieur au sein de X-Force), Sage (ancienne coéquipière et alliée)."
+    }
+  ],
+  [
+    "Shadowcat",
+    "Deerfield",
+    -87.85,
+    42.17,
+    "shadowcat.webp",
+    {
+      "Identité civile": "Katherine Anne « Kitty » Pryde.",
+      "Lieu de naissance": "Deerfield, Illinois, États-Unis.",
+      "Pouvoir mutant": "Elle possède la capacité de rendre son corps intangible afin de traverser la matière solide. Elle peut étendre ce pouvoir aux personnes et aux objets qu’elle touche. Elle peut également marcher dans les airs, perturber les systèmes électroniques en les traversant et rendre certaines parties de son corps intangibles indépendamment des autres.",
+      "Alias et surnoms": "Étincelle (Sprite), Ariel, Shadowcat, Kitty, Kate Pryde, Star-Lord, Capitaine Kate Pryde, Reine Rouge, Shadowkat, Katya (surnom donné par Colossus).",
+      "Créateurs": "Chris Claremont et John Byrne (X-Men n°129, janvier 1980).",
+      "Physique": "1,68 m, cheveux châtains et yeux noisette.",
+      "Affiliations": "X-Men, Excalibur (membre fondatrice), S.H.I.E.L.D., Gardiens de la Galaxie, X-Men Gold (cheffe), Maraudeurs (fondatrice et capitaine), Compagnie commerciale des Damnés (Reine Rouge), Conseil silencieux de Krakoa, Institut Xavier, école Jean Grey (ancienne codirectrice), Exceptional X-Men (mentor).",
+      "Famille et proches": "Carmen Pryde (père, décédé), Theresa Pryde (mère), Samuel Prydeman (grand-père), Lockheed (dragon extraterrestre et fidèle compagnon), Piotr Raspoutine, alias Colossus (ancien fiancé et romance emblématique), Peter Quill, alias Star-Lord (ancien fiancé), Pete Wisdom (ancien compagnon), Bobby Drake, alias Iceberg (ancien compagnon), Illyana Raspoutine, alias Magik (meilleure amie), Rachel Summers (amie proche), Wolverine (mentor et figure paternelle), Tornade (grande sœur de cœur), Diablo (ami proche)."
+    }
+  ],
+  [
+    "Sunspot",
+    "Rio de Janeiro",
+    -43.17,
+    -22.91,
+    "sunspot.webp",
+    {
+      "Identité civile": "Roberto da Costa.",
+      "Lieu de naissance": "Rio de Janeiro, Brésil.",
+      "Pouvoir mutant": "Il peut absorber et stocker l’énergie solaire pour la convertir en force physique surhumaine. Il peut également projeter de puissantes rafales d’énergie solaire, générer une chaleur intense et voler. Lorsqu’il utilise ses pouvoirs, son corps devient entièrement noir et s’entoure d’une aura d’énergie solaire. Ses capacités diminuent à mesure que ses réserves d’énergie s’épuisent.",
+      "Alias et surnoms": "Sunspot, Bobby, Berto, Antonio Delgado, la Tour Noire, le Roi Noir, Lord Impérial du Club des Damnés, Citizen V.",
+      "Créateurs": "Chris Claremont et Bob McLeod (Marvel Graphic Novel n°4 : The New Mutants, 1982).",
+      "Physique": "1,77 m, cheveux noirs et yeux marron. Peau noire opaque et yeux blancs luminescents lorsqu’il utilise ses pouvoirs.",
+      "Affiliations": "Nouveaux Mutants (membre fondateur), Égarés, X-Force, X-Corporation, X-Men, Jeunes X-Men, Club des Damnés (ancien Lord Impérial), Avengers, A.I.M. (ancien dirigeant), Nouveaux Avengers (fondateur et chef de sa propre équipe), U.S.Avengers (chef), Confrérie d’Arakko.",
+      "Famille et proches": "Emmanuel da Costa (père, décédé), Nina da Costa (mère), João (oncle), Roi Feu (double génétique), Juliana Sandoval (premier amour, décédée), Tabitha Smith, alias Boom-Boom (ancienne compagne), Sam Guthrie, alias Rocket (meilleur ami), Danielle Moonstar, Rahne Sinclair et Illyana Raspoutine (amies proches), Charles Xavier, Magnéto et Cable (anciens mentors)."
+    }
+  ],
+  [
+    "Goblin Queen",
+    "Nebraska (approx.)",
+    -99.9,
+    41.5,
+    "madelyne-pryor.webp",
+    {
+      "Identité civile": "Madelyne Jennifer Pryor-Summers.",
+      "Lieu de naissance": "Laboratoire de Mister Sinistre, Nebraska, États-Unis.",
+      "Pouvoir mutant": "Elle possède de puissantes capacités télépathiques et télékinétiques lui permettant de lire et de manipuler les pensées, de créer des illusions psychiques, de déplacer la matière et de générer des champs de force. Elle maîtrise également la magie démoniaque, qui lui permet d’invoquer et de contrôler des démons, d’ouvrir des portails dimensionnels et d’altérer localement la réalité.",
+      "Alias et surnoms": "Goblin Queen, Reine-Démon, Reine des Gobelins, Reine Rouge, Reine des Limbes, Tour Noire du Club des Damnés, Anodyne, Maddie, Lyn, Red.",
+      "Créateurs": "Chris Claremont et Paul Smith (Uncanny X-Men n°168, avril 1983).",
+      "Physique": "1,67 m, cheveux roux et yeux verts. Apparence physique quasiment identique à celle de Jean Grey.",
+      "Affiliations": "X-Men (ancienne alliée), Club des Damnés, Culte des Damnés, Sororité des mutantes (fondatrice et cheffe), démons des Limbes (souveraine), Dark X-Men (fondatrice et cheffe).",
+      "Famille et proches": "Mister Sinistre (créateur), Jean Grey (originale dont elle est le clone et sœur de cœur), Scott Summers, alias Cyclope (ancien époux), Nathan Summers, alias Cable (fils), Stryfe (clone de son fils), Hope Summers (petite-fille adoptive), Alex Summers, alias Havok (ancien beau-frère et romance emblématique), Nate Grey, alias X-Man (ancien partenaire), Illyana Raspoutine, alias Magik (alliée et prédécesseure sur le trône des Limbes), S’ym et N’astirh (anciens alliés démoniaques)."
+    }
+  ],
+  [
+    "Professor X",
+    "New York",
+    -74.006,
+    40.71,
+    "professor-x.webp",
+    {
+      "Identité civile": "Charles Francis Xavier.",
+      "Lieu de naissance": "New York, État de New York, États-Unis.",
+      "Pouvoir mutant": "Il est l’un des télépathes les plus puissants de la planète. Il peut lire et contrôler les pensées, modifier ou effacer les souvenirs, créer des illusions psychiques, paralyser mentalement ses adversaires et projeter sa conscience sur le plan astral. Il peut également détecter la présence de mutants à grande distance. Grâce à Cerebro, il peut amplifier ses capacités télépathiques à l’échelle planétaire.",
+      "Alias et surnoms": "Professeur Xavier, Docteur X, Chuck, Charley, X, Prisonnier M-13, Consort royal de l’Empire Shi’ar, Onslaught (entité psychique née de la fusion d’une partie de son esprit avec celui de Magnéto).",
+      "Créateurs": "Stan Lee et Jack Kirby (X-Men n°1, septembre 1963).",
+      "Physique": "1,82 m, chauve (anciennement blond) et yeux bleus. Longtemps paraplégique à la suite de son affrontement avec Lucifer, il utilise un fauteuil roulant ou un fauteuil antigravitationnel. Il a retrouvé à plusieurs reprises l’usage de ses jambes.",
+      "Affiliations": "Armée américaine, X-Men (fondateur et mentor), Institut Xavier (fondateur et directeur), Nouveaux Mutants (fondateur et mentor), Starjammers, Cadre K (fondateur), les Douze, Génération X, Illuminati (membre fondateur), Excalibur (version de Genosha), Conseil silencieux de Krakoa (membre fondateur).",
+      "Famille et proches": "Brian Xavier (père), Sharon Xavier (mère), Kurt Marko (beau-père), Cain Marko, alias le Fléau (frère par alliance), Cassandra Nova (sœur jumelle), David Haller, alias Légion (fils), Xandra Neramani (fille), Lilandra Neramani (ancienne épouse et romance emblématique), Moira MacTaggert (ancienne fiancée), Gabrielle Haller (ancienne compagne et mère de Légion), Amelia Voght (ancienne compagne), Magnéto (meilleur ami et rival idéologique), Cyclope (protégé et héritier spirituel), Jean Grey (protégée)."
+    }
+  ],
+  [
+    "Apocalypse",
+    "Akkaba · Égypte (approx.)",
+    31,
+    27,
+    "apocalypse.webp",
+    {
+      "Identité civile": "En Sabah Nur.",
+      "Lieu de naissance": "Akkaba, Égypte antique, vers 3000 av. J.-C.",
+      "Pouvoir mutant": "Il possède la capacité de contrôler sa propre structure moléculaire, lui permettant de modifier son apparence, sa taille, sa masse et de transformer ses membres en armes. Il dispose également d’une force et d’une résistance surhumaines, d’un facteur régénérateur et d’une longévité exceptionnelle. La technologie des Célestes a considérablement amplifié ses pouvoirs, lui permettant notamment de voler, de se téléporter et de projeter de puissantes rafales d’énergie. Il maîtrise également la magie mutante.",
+      "Alias et surnoms": "Le Premier, l’Éternel, le Grand Seigneur, le Grand A, En Sabah Nur, Set, Kali-Ma, Huitzilopochtli, Sauru, le Révélateur.",
+      "Créateurs": "Louise Simonson et Jackson Guice (X-Factor n°5, juin 1986, première apparition complète dans le n°6, juillet 1986).",
+      "Physique": "2,13 m (taille variable), généralement chauve, yeux rouges, peau grise aux reflets bleutés et marques bleues caractéristiques reliant ses lèvres à ses tempes.",
+      "Affiliations": "Pillards des Sables, Externels, Clan Akkaba (fondateur), Cavaliers d’Apocalypse (fondateur et chef), Alliance du Mal, Cavaliers Noirs (fondateur), les Douze, Excalibur, Conseil silencieux de Krakoa (membre fondateur), Grand Cercle d’Arakko.",
+      "Famille et proches": "Baal (père adoptif), Genesis (épouse), Mort, Guerre, Famine et Pestilence (ses quatre enfants et premiers Cavaliers), William Rolfson, alias Génocide (fils), Autumn Rolfson (ancienne amante), Stryfe (fils adoptif), Jonothon Starsmore, alias Chamber (descendant), Clarice Ferguson, alias Blink (descendante), Evan Sabahnur, alias Genesis (clone), Mister Sinistre (ancien disciple), Archangel (ancien Cavalier et successeur désigné), Cable (ennemi juré)."
+    }
+  ],
+  [
+    "Sabretooth",
+    "Canada (approx.)",
+    -100,
+    60,
+    "sabretooth.webp",
+    {
+      "Identité civile": "Victor Creed.",
+      "Lieu de naissance": "Lieu inconnu, Canada.",
+      "Pouvoir mutant": "Il possède un facteur autoguérisseur lui permettant de régénérer ses tissus, de résister aux maladies et aux poisons et de ralentir considérablement son vieillissement. Il dispose également d’une force, d’une agilité, d’une endurance et de réflexes surhumains, de sens hyperdéveloppés, de griffes acérées et de puissantes canines. Son squelette et ses griffes ont été renforcés à plusieurs reprises par de l’adamantium.",
+      "Alias et surnoms": "Sabretooth, Creed, Victor, Slasher, El Tigre, Der Schlächter (le Boucher).",
+      "Créateurs": "Chris Claremont et John Byrne (Iron Fist n°14, août 1977).",
+      "Physique": "1,98 m, cheveux blonds et yeux ambrés. Musculature imposante, pilosité abondante, traits bestiaux, longues canines et griffes particulièrement développées.",
+      "Affiliations": "CIA, Équipe X, Arme X, Maraudeurs, Confrérie des mauvais mutants, Facteur X (sous la contrainte), X-Men, la Main, Académie des Damnés, Uncanny Avengers, Weapon X-Force (ancien chef), Exilés de Krakoa.",
+      "Famille et proches": "Zebediah Creed (père), mère non identifiée, Saul Creed (frère), Clara Creed (sœur), Graydon Creed (fils), Mystique (ancienne amante et mère de son fils), Birdy (ancienne assistante télépathe), Wolverine (ennemi juré), Maverick (ancien coéquipier), Mister Sinistre (ancien employeur), le Constricteur (ancien partenaire).",
+      "Précision": "Contrairement au film X-Men Origins: Wolverine, Dents-de-Sabre et Wolverine ne sont pas frères dans la continuité principale des comics Marvel (Terre-616)."
+    }
+  ],
+  [
+    "White Queen",
+    "Boston",
+    -71.06,
+    42.36,
+    "emma-frost.webp",
+    {
+      "Identité civile": "Emma Grace Frost.",
+      "Lieu de naissance": "Boston, Massachusetts, États-Unis.",
+      "Pouvoir mutant": "Puissante télépathe, elle peut lire et contrôler les pensées, modifier les souvenirs, créer des illusions psychiques, projeter sa conscience sur le plan astral et provoquer des attaques mentales. Sa mutation secondaire lui permet de transformer son corps en diamant organique, lui conférant une force et une résistance surhumaines ainsi qu’une immunité aux intrusions psychiques. Sous cette forme, elle ne peut généralement plus utiliser ses pouvoirs télépathiques.",
+      "Alias et surnoms": "Reine Blanche (White Queen), Reine Noire, Roi Noir, Phénix, Miss Frost, Hazel Kendal.",
+      "Créateurs": "Chris Claremont et John Byrne (X-Men n°129, janvier 1980).",
+      "Physique": "1,78 m, cheveux blonds platine (naturellement châtains) et yeux bleus. Corps translucide et cristallin sous sa forme de diamant.",
+      "Affiliations": "Club des Damnés (Reine Blanche puis Roi Noir), Hellions (fondatrice et mentor), Académie du Massachusetts (directrice), Génération X (cofondatrice et mentor), X-Men, Institut Xavier (ancienne codirectrice), Cabale de Norman Osborn, Dark X-Men (cheffe), Équipe d’Extinction, les Cinq Phénix, Révolution mutante, Conseil silencieux de Krakoa (membre fondatrice), Compagnie commerciale des Damnés (Reine Blanche), Maraudeurs, Exceptional X-Men (mentor).",
+      "Famille et proches": "Winston Frost (père), Hazel Frost (mère), Christian Frost (frère aîné), Adrienne Frost (sœur aînée), Cordelia Frost (sœur cadette), Sophie, Esme, Phoebe, Celeste et Mindee, alias les Stepford Cuckoos (filles génétiques et clones), Scott Summers, alias Cyclope (romance emblématique), Tony Stark, alias Iron Man (ancien époux de convenance), Sebastian Shaw (ancien partenaire et rival), Sean Cassidy, alias le Hurleur (ancien codirecteur de l’Académie du Massachusetts), Kitty Pryde (ancienne rivale devenue amie et alliée), Jean Grey (rivale sentimentale et alliée)."
+    }
+  ],
+  [
+    "Cable",
+    "Salem Center",
+    -73.6,
+    41.33,
+    "cable.webp",
+    {
+      "Identité civile": "Nathan Christopher Charles Summers.",
+      "Lieu de naissance": "Institut Xavier, Salem Center, État de New York, États-Unis (élevé dans un futur alternatif du XXXIXᵉ siècle).",
+      "Pouvoir mutant": "Il possède de puissantes capacités télépathiques et télékinétiques lui permettant de lire et de contrôler les pensées, de déplacer la matière, de générer des champs de force et de voler. Il consacre généralement une grande partie de ses pouvoirs à contenir le virus techno-organique dont Apocalypse l’a infecté durant son enfance. Ses parties cybernétiques lui confèrent une force et une résistance surhumaines. Il peut également voyager dans le temps grâce à une technologie futuriste.",
+      "Alias et surnoms": "Nathan Dayspring, Askani’son (Fils des Askani), l’Élu, le Messie mutant, Nathan Winters, le Voyageur, Soldier X, Kid Cable (version adolescente).",
+      "Créateurs": "Chris Claremont et Rick Leonardi (Uncanny X-Men n°201, janvier 1986, sous les traits de Nathan Summers). Louise Simonson et Rob Liefeld (New Mutants n°87, mars 1990, première apparition complète sous l’identité de Cable).",
+      "Physique": "2,03 m, cheveux blancs et yeux bleus, dont l’œil gauche émet fréquemment une lueur jaune. Musculature imposante, bras gauche et partie du torse techno-organiques, cicatrice en forme d’étoile autour de l’œil droit.",
+      "Affiliations": "Clan Askani, Clan d’Élue, Wild Pack, Six Pack (fondateur et chef), Nouveaux Mutants (mentor et chef), X-Force (fondateur et chef), X-Men, Clan Summers, Providence (fondateur et dirigeant), Avengers Unity Squad, S.W.O.R.D., X-Men Red.",
+      "Famille et proches": "Scott Summers, alias Cyclope (père), Madelyne Pryor, alias la Reine-Démon (mère biologique), Jean Grey (mère adoptive), Rachel Summers, alias Askani (demi-sœur issue d’un futur alternatif), Alex Summers, alias Havok (oncle), Gabriel Summers, alias Vulcain (oncle), Corsaire (grand-père paternel), Stryfe (clone et ennemi juré), Nate Grey, alias X-Man (homologue génétique d’une réalité alternative), Aliya Jenskot (épouse décédée), Tyler Dayspring, alias Genesis (fils adoptif), Hope Summers (fille adoptive), Domino (ancienne compagne et partenaire emblématique), Deadpool (ami et partenaire), Sam Guthrie, alias Rocket (protégé), Apocalypse (ennemi juré)."
+    }
+  ],
+  [
+    "Psylocke",
+    "Essex (approx.)",
+    0.55,
+    51.75,
+    "psylocke.webp",
+    {
+      "Identité civile": "Elizabeth « Betsy » Braddock.",
+      "Lieu de naissance": "Manoir Braddock, Essex, Angleterre.",
+      "Pouvoir mutant": "Elle possède de puissantes capacités télépathiques et télékinétiques lui permettant de lire et de contrôler les pensées, de créer des illusions psychiques, de déplacer la matière et de générer des champs de force. Elle peut concentrer son énergie psychique sous la forme d’une lame capable de neutraliser ses adversaires en perturbant leur système nerveux. Elle peut également matérialiser des armes télékinétiques, notamment un katana.",
+      "Alias et surnoms": "Betsy, Psylocke, Captain Britain, Lady Mandarin, Mort (Cavalier d’Apocalypse), la Dame Papillon.",
+      "Créateurs": "Chris Claremont et Herb Trimpe (Captain Britain n°8, décembre 1976). Première apparition sous l’identité de Psylocke dans New Mutants Annual n°2, octobre 1986.",
+      "Physique": "1,80 m, cheveux violets (naturellement blonds) et yeux bleus. Elle a longtemps occupé le corps de la mutante japonaise Kwannon. Une aura psychique en forme de papillon apparaît fréquemment autour de son visage lorsqu’elle utilise ses pouvoirs.",
+      "Affiliations": "Division Psi du S.T.R.I.K.E., Club des Damnés, X-Men, Main (sous conditionnement mental), X-Men Blue, X-Treme X-Men, Exilés, Uncanny X-Force, X-Force, Cavaliers d’Apocalypse, Excalibur (cheffe), Corps des Captain Britain, Chevaliers de X (cheffe).",
+      "Famille et proches": "Sir James Braddock (père), Elizabeth Braddock (mère), Brian Braddock, alias Captain Britain (frère jumeau), Jamie Braddock, alias Monarch (frère aîné), Meggan (belle-sœur), Maggie Braddock (nièce), Warren Worthington III, alias Archangel (romance emblématique), Fantomex (ancien compagnon), Cluster (ancienne compagne), Rachel Summers, alias Askani (compagne), Kwannon (ancienne rivale et alliée), Wolverine et Tornade (amis proches)."
+    }
+  ],
+  [
+    "Colossus",
+    "Oust-Ordynski",
+    104.75,
+    52.8,
+    "colossus.webp",
+    {
+      "Identité civile": "Piotr Nikolaïevitch Raspoutine (Peter Rasputin).",
+      "Lieu de naissance": "Kolkhoze d’Oust-Ordynski, près du lac Baïkal, Sibérie, Russie.",
+      "Pouvoir mutant": "Il peut transformer intégralement son corps en acier organique, augmentant considérablement sa taille, sa masse, sa force et son endurance. Sous cette forme, il possède une résistance exceptionnelle aux impacts physiques, aux températures extrêmes et à la plupart des armes conventionnelles. Il peut également se passer de nourriture et d’oxygène tant qu’il conserve sa forme métallique.",
+      "Alias et surnoms": "Peter, Petey, Petya, Peter Nicholas, le Prolétaire, le Fléau (avatar de Cyttorak), Phénix, Guerre (Cavalier d’Apocalypse).",
+      "Créateurs": "Len Wein et Dave Cockrum (Giant-Size X-Men n°1, mai 1975).",
+      "Physique": "1,98 m sous sa forme humaine et 2,26 m sous sa forme métallique, cheveux noirs et yeux bleus. Musculature imposante et corps recouvert de plaques d’acier organique argenté lorsqu’il utilise ses pouvoirs.",
+      "Affiliations": "X-Men, X-Men Gold, Acolytes, Excalibur, Équipe d’Extinction, les Cinq Phénix, X-Force de Cable, Extraordinary X-Men, Cavaliers d’Apocalypse, Conseil silencieux de Krakoa, X-Force de Krakoa.",
+      "Famille et proches": "Nikolaï Raspoutine (père), Alexandra Raspoutina (mère), Mikhaïl Raspoutine (frère aîné), Illyana Raspoutina, alias Magik (sœur cadette), Grigori Raspoutine (ancêtre), Kitty Pryde, alias Shadowcat (ancienne fiancée et romance emblématique), Nereel (ancienne amante), Peter (fils présumé avec Nereel), Zsaji (ancienne romance), Neena Thurman, alias Domino (ancienne compagne), Kayla (ancienne compagne), Wolverine et Diablo (meilleurs amis), Tornade (amie proche)."
+    }
+  ],
+  [
+    "Rogue",
+    "Mississippi (approx.)",
+    -89.7,
+    32.7,
+    "rogue.webp",
+    {
+      "Identité civile": "Anna Marie LeBeau (nom de naissance inconnu).",
+      "Lieu de naissance": "Comté de Caldecott, Mississippi, États-Unis.",
+      "Pouvoir mutant": "Elle peut absorber par simple contact physique les pouvoirs, les souvenirs, les connaissances, la personnalité et l’énergie vitale d’autrui. La durée de cette absorption dépend généralement de celle du contact, qui peut provoquer un coma, voire la mort de sa victime. Elle a longtemps possédé la force surhumaine, l’invulnérabilité et la capacité de voler de Carol Danvers, avant d’acquérir des capacités similaires grâce à Wonder Man. Elle a progressivement appris à contrôler son pouvoir d’absorption.",
+      "Alias et surnoms": "Rogue, Malicia (VF), Anna Raven, Marie Darkhölme, Gloria Marie Brickman, Miss Smith, Anna Marie LeBeau.",
+      "Créateurs": "Chris Claremont et Michael Golden (Avengers Annual n°10, 1981).",
+      "Physique": "1,73 m, cheveux châtains avec une large mèche blanche caractéristique sur le devant et yeux verts.",
+      "Affiliations": "Confrérie des mauvais mutants, X-Men, X-Men de l’île de Muir, X-Men Blue, X-Treme X-Men (membre fondatrice), X.S.E., X-Men Legacy, Uncanny Avengers (membre fondatrice et ancienne cheffe), Excalibur, école Jean Grey (enseignante), Uncanny X-Men (cheffe de l’équipe de Louisiane).",
+      "Famille et proches": "Owen (père biologique), Priscilla (mère biologique), Carrie (tante maternelle), Mystique et Destinée (mères adoptives), Kurt Wagner, alias Diablo (frère adoptif), Graydon Creed (frère adoptif), Rémy LeBeau, alias Gambit (époux et romance emblématique), Cody Robbins (premier amour), Magnéto (ancienne romance), Joseph (ancien intérêt amoureux), Wolverine (ami proche et figure protectrice), Tornade (amie proche), Carol Danvers (ancienne adversaire devenue alliée), Charles Xavier (mentor)."
+    }
+  ],
+  [
+    "Bishop",
+    "Brooklyn · Terre-1191",
+    -73.95,
+    40.65,
+    "bishop.webp",
+    {
+      "Identité civile": "Lucas Bishop.",
+      "Lieu de naissance": "Camp d’internement pour mutants, Brooklyn, États-Unis (Terre-1191).",
+      "Pouvoir mutant": "Il peut absorber, stocker et rediriger différentes formes d’énergie, notamment électrique, thermique et cinétique, sous la forme de puissantes rafales de force concussive. Il peut également utiliser l’énergie absorbée pour augmenter sa force physique, son endurance, sa résistance et ses capacités de guérison. Il possède aussi un sens instinctif de l’orientation spatio-temporelle.",
+      "Alias et surnoms": "Bishop, Lucas, le Dernier X-Man, Capitaine-commandant de Krakoa.",
+      "Créateurs": "Whilce Portacio et John Byrne (Uncanny X-Men n°282, novembre 1991).",
+      "Physique": "1,98 m, cheveux noirs et yeux marron (rouges lorsqu’il utilise ses pouvoirs). Musculature imposante et tatouage en forme de « M » autour de l’œil droit, marque distinctive des mutants de son époque. Il a également porté un bras droit cybernétique.",
+      "Affiliations": "X.S.E. (Xavier’s Security Enforcers), Escouade Oméga (chef), X-Men, X-Men Gold, X-Treme X-Men, X.S.E. (X-Treme Sanctions Executive), police de New York, ONE*, Uncanny X-Force, Maraudeurs, Grands Capitaines de Krakoa (ancien capitaine-commandant).",
+      "Famille et proches": "Burnum Bishop (père), Kadee Bishop (mère), Shard Bishop (sœur cadette), Gateway (arrière-grand-père de sa réalité), grand-mère non identifiée (figure maternelle), Malcolm et Randall (amis et anciens coéquipiers de l’Escouade Oméga), Tornade (amie et alliée), Gambit (ancien rival devenu ami), Sage (amie et partenaire d’enquête), Trevor Fitzroy (ennemi juré), Cable (ancien adversaire), Hope Summers (ancienne cible de sa traque temporelle)."
+    }
+  ],
+  [
+    "Jubilee",
+    "Beverly Hills",
+    -118.4,
+    34.07,
+    "jubilee.webp",
+    {
+      "Identité civile": "Jubilation Lee.",
+      "Lieu de naissance": "Beverly Hills, Californie, États-Unis.",
+      "Pouvoir mutant": "Elle peut générer et projeter des sphères d’énergie plasmatique multicolores semblables à des feux d’artifice, dont elle contrôle la trajectoire, l’intensité et l’explosion. Elle peut ainsi éblouir, étourdir ou blesser ses adversaires et détruire des structures solides. Après avoir perdu ses pouvoirs lors du Jour-M, elle est temporairement devenue une vampire, avant de retrouver ses capacités mutantes grâce à la Force Phénix.",
+      "Alias et surnoms": "Jubilee, Jubes, Jubi, Wondra (au sein des New Warriors).",
+      "Créateurs": "Chris Claremont et Marc Silvestri (Uncanny X-Men n°244, mai 1989).",
+      "Physique": "1,68 m, cheveux noirs et yeux marron. Lunettes de soleil roses et long manteau jaune caractéristiques.",
+      "Affiliations": "X-Men, X-Men Blue, Génération X (membre fondatrice puis mentor de la seconde génération), X-Corps, New Warriors, Excalibur, Institut Xavier, école Jean Grey, Uncanny X-Men (équipe de Louisiane).",
+      "Famille et proches": "Zhan Lee (père), Jingyi Lee (mère), Hope Lee (tante paternelle), Shogo Lee (fils adoptif), Wolverine (mentor et figure paternelle), Everett Thomas, alias Synch (premier amour), Jonothon Starsmore, alias Chamber (ancienne romance), Laura Kinney, alias X-23 (amie proche), Malicia et Psylocke (amies proches), Emma Frost et le Hurleur (anciens mentors)."
+    }
   ]
 ]
 document.querySelector('.status').textContent=people.length+' personnages'
@@ -326,8 +583,12 @@ const fullDepth=Math.cos(45*rad),hideDepth=Math.cos(65*rad)
 // Directions fixes pour les sites très proches de New York et d’Allemagne.
 // Aucun déplacement en cascade quand un voisin disparaît.
 const offsets=new Map([
- ['Phénix',[-12,-12]],['Strong Guy',[12,-12]],
- ['Storm',[-12,12]],['Archangel',[12,12]],
+ ['PHOENIX',[-24,-24]],['Strong Guy',[0,-24]],['White Queen',[24,-24]],
+ ['Professor X',[-24,0]],['Cable',[0,0]],['Archangel',[24,0]],
+ ['Storm',[-12,24]],['Bishop',[12,24]],
+ ['Shadowcat',[0,-12]],['Beast',[0,12]],
+ ['Morph',[12,0]],['Goblin Queen',[-12,0]],
+ ['Psylocke',[-14,0]],
  ['Magneto',[0,-8]],['Nightcrawler',[0,8]]
 ])
 function draw(){
