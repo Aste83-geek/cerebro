@@ -51,7 +51,7 @@ const people=[
     }
   ],
   [
-    "PHOENIX",
+    "Phoenix",
     "Annandale-on-Hudson",
     -73.91,
     42.03,
@@ -542,7 +542,9 @@ function show(i,pinned){
  fitName()
  const {left,top}=selected.getBoundingClientRect()
  const u=left+16,v=top+16,bw=bio.offsetWidth
- bio.style.left=Math.max(8,Math.min(w-bw-8,u<w/2?u+18:u-bw-18))+'px'
+ const [leftEdge,rightEdge]=group?.has(selected)?bounds():[u,u]
+ const side=w-rightEdge>=leftEdge?rightEdge+18:leftEdge-bw-18
+ bio.style.left=Math.max(8,Math.min(w-bw-8,side))+'px'
  bio.style.top=Math.max(8,Math.min(h-bio.offsetHeight-10,v-bio.offsetHeight/2))+'px'
  // Réinitialiser le défilement une fois la fiche visible et dimensionnée.
  bio.scrollTop=0
@@ -550,7 +552,7 @@ function show(i,pinned){
 function leave(){clearTimeout(timer);if(!lock)timer=setTimeout(hide,420)}
 bio.onmouseenter=()=>clearTimeout(timer);bio.onmouseleave=leave
 people.forEach(([name,city,a,b],i)=>{
- let el=document.createElement('button');el.className='pin';el.style.cssText='left:0;top:0;will-change:transform';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&directory.hidden&&e.pointerType==='mouse')show(i,false)};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
+ let el=document.createElement('button');el.className='pin';el.style.cssText='left:0;top:0;will-change:transform';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&directory.hidden&&e.pointerType==='mouse'){expand(el);show(i,false)}};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
 })
 people.map(([name,city,a,b],i)=>({name,city,a,b,i}))
  .sort((a,b)=>a.name.localeCompare(b.name,"fr",{sensitivity:"base"}))
@@ -591,7 +593,75 @@ const offsets=new Map([
  ['Psylocke',[-14,0]],
  ['Magneto',[0,-8]],['Nightcrawler',[0,8]]
 ])
+// Coordonnées écran au repos. Le groupe reste fixe pendant la sélection.
+const positions=new Map(), gap=40
+let group=null
+function place(el,u,v){
+ el.style.transform='translate3d('+(u-16)+'px,'+(v-16)+'px,0)'
+}
+function collapse(){
+ if(!group)return
+ for(const el of group.keys())place(el,...positions.get(el))
+ group=null
+}
+function near([u,v],[a,b]){
+ return Math.max(Math.abs(u-a),Math.abs(v-b))<gap-1e-6
+}
+function expand(seed){
+ if(group?.has(seed)||!positions.has(seed))return
+ collapse()
+ const members=new Set([seed])
+ for(const el of members){
+  for(const [other,p] of positions)if(Math.hypot(p[0]-positions.get(seed)[0],p[1]-positions.get(seed)[1])<=80&&near(positions.get(el),p))members.add(other)
+ }
+ if(members.size<2)return
+ const occupied=[...positions].filter(([el])=>!members.has(el)).map(([,p])=>p)
+ const [cx,cy]=positions.get(seed)
+ const slots=[]
+ for(let u=cx%gap-gap;u<=w-16;u+=gap){
+  if(u<16)continue
+  for(let v=cy%gap-gap;v<=h-16;v+=gap)if(v>=16)slots.push([u,v])
+ }
+ const layout=new Map()
+ for(const el of members){
+  const [a,b]=positions.get(el)
+  let best,score=Infinity
+  for(const p of slots){
+   const d=(p[0]-a)**2+(p[1]-b)**2
+   if(d<score&&!occupied.some(q=>near(p,q))){best=p;score=d}
+  }
+  if(!best)return
+  occupied.push(best)
+  layout.set(el,best)
+ }
+ group=layout
+ for(const [el,p] of group)place(el,...p)
+}
+function bounds(){
+ const points=[...group.values(),...[...group.keys()].map(el=>positions.get(el))]
+ const xs=points.map(p=>p[0]),ys=points.map(p=>p[1])
+ return [Math.min(...xs),Math.max(...xs),Math.min(...ys),Math.max(...ys)]
+}
+window.addEventListener('pointermove',e=>{
+ if(e.pointerType!=='mouse'||drag||!directory.hidden||bio.contains(e.target))return
+ const {clientX:u,clientY:v}=e
+ if(group){
+  const [left,right,top,bottom]=bounds()
+  if(u>=left-26&&u<=right+26&&v>=top-26&&v<=bottom+26)return
+  collapse()
+ }
+ if(lock)return
+ let closest,distance=24
+ for(const [el,[a,b]] of positions){
+  const d=Math.hypot(u-a,v-b)
+  if(d<distance){closest=el;distance=d}
+ }
+ if(closest)expand(closest)
+})
+document.addEventListener('pointerleave',collapse)
 function draw(){
+ group=null
+ positions.clear()
  frame=0
  r=Math.min(w*.422,h*.343)*z
  x=w/2
@@ -637,7 +707,8 @@ function draw(){
    u+=offset[0]*scale
    v+=offset[1]*scale
   }
-  el.style.transform='translate3d('+(u-16)+'px,'+(v-16)+'px,0)'
+  if(!el.disabled)positions.set(el,[u,v])
+  place(el,u,v)
  })
 }
 onresize=()=>{
@@ -660,6 +731,7 @@ fetch('land.json').then(res=>res.json()).then(data=>{
 })
 earth.onpointerdown=e=>{
  if(!e.isPrimary || e.button!==0)return
+ collapse()
  hide()
  directory.hidden=true
  earth.setPointerCapture(e.pointerId)
@@ -689,7 +761,7 @@ earth.onwheel=e=>{
  zoom(-Math.max(-.12,Math.min(.12,delta*.001)))
 }
 reset.onclick=()=>{[lon,lat]=initialView;z=1;zoom(0)}
-list.onclick=()=>{hide();directory.hidden=!directory.hidden}
-onkeydown=e=>{if(e.key==='Escape'){hide();directory.hidden=true}}
+list.onclick=()=>{collapse();hide();directory.hidden=!directory.hidden}
+onkeydown=e=>{if(e.key==='Escape'){collapse();hide();directory.hidden=true}}
 full.hidden=!document.fullscreenEnabled;full.onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
 if(matchMedia('(pointer:coarse)').matches)document.querySelector('.hint').lastChild.textContent='Glissez pour tourner · Touchez un point'
