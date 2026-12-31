@@ -63,3 +63,11 @@ footer{bottom:0;padding-bottom:12px;flex-wrap:wrap}
 .profile>div{flex:1;min-width:0;overflow-wrap:anywhere}
 #directory button{white-space:nowrap;gap:10px;text-align:left;height:auto;min-height:50px}
 @media(max-width:600px){footer{gap:8px}.profile h2{font-size:clamp(18px,5.5vw,25px)}}
+#language{position:relative;z-index:2;padding:0 13px;gap:8px;border-color:#76eaff;background:#093351;box-shadow:0 0 14px #4cdfff33}
+#language:hover,#language:focus-visible{background:#125579;outline:2px solid #9af4ff}
+#language svg{width:26px;height:auto;stroke:none;border-radius:2px}
+html[lang=fr] .fr,html[lang=en] .gb{display:none}
+#bio{max-height:min(80dvh,740px,calc(96dvh - 62px))}
+@media(max-width:960px){.logo span{display:none}}
+@media(max-width:480px){#list span{display:none}#list{width:44px;padding:0}#language{padding:0 10px;gap:6px}}
+@media(max-width:340px){.logo img{display:none}}

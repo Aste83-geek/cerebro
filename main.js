@@ -1,4 +1,4 @@
-const people=[
+const frenchPeople=[
   [
     "Cyclops",
     "Anchorage",
@@ -513,8 +513,14 @@ const people=[
     }
   ]
 ]
-document.querySelector('.status').textContent=people.length+' personnages'
-directory.querySelector('.small').textContent='Les '+people.length+' personnages'
+const languageButton=document.getElementById('language')
+const englishPeople=frenchPeople.map(([name,,lon,lat,image])=>{
+ const {city,fields}=englishProfiles[name]
+ return [name,city,lon,lat,image,fields]
+})
+let english=false
+try { english=localStorage.getItem('cerebro.language')==='en' } catch {}
+let people=english?englishPeople:frenchPeople
 const initialView=[-115,41]
 const c=earth.getContext('2d'),proj=geo.geoOrthographic(),path=geo.geoPath(proj,c),grid=geo.geoGraticule10()
 let land,w,h,r,x,y,lon=initialView[0],lat=initialView[1],z=1,drag,lock=false,timer,selected
@@ -537,7 +543,7 @@ function show(i,pinned){
  selected.classList.add('active')
  const rows=Object.entries(fields).map(([label,value])=>
   `<dt>${label}</dt><dd>${value}</dd>`).join('')
- bio.innerHTML=`<button aria-label="Fermer" class="round">×</button><div class="profile"><img src="${portrait}" alt="${name}"><div><div class="small">${city}</div><h2>${name}</h2></div></div><dl>${rows}</dl>`
+ bio.innerHTML=`<button aria-label="${english?'Close':'Fermer'}" class="round">×</button><div class="profile"><img src="${portrait}" alt="${name}"><div><div class="small">${city}</div><h2>${name}</h2></div></div><dl>${rows}</dl>`
  bio.firstChild.onclick=hide;bio.hidden=false
  fitName()
  const {left,top}=selected.getBoundingClientRect()
@@ -545,7 +551,7 @@ function show(i,pinned){
  const [leftEdge,rightEdge]=group?.has(selected)?bounds():[u,u]
  const side=w-rightEdge>=leftEdge?rightEdge+18:leftEdge-bw-18
  bio.style.left=Math.max(8,Math.min(w-bw-8,side))+'px'
- bio.style.top=Math.max(8,Math.min(h-bio.offsetHeight-10,v-bio.offsetHeight/2))+'px'
+ bio.style.top=Math.max(languageButton.getBoundingClientRect().bottom+6,Math.min(h-bio.offsetHeight-10,v-bio.offsetHeight/2))+'px'
  // Réinitialiser le défilement une fois la fiche visible et dimensionnée.
  bio.scrollTop=0
 }
@@ -554,12 +560,15 @@ bio.onmouseenter=()=>clearTimeout(timer);bio.onmouseleave=leave
 people.forEach(([name,city,a,b],i)=>{
  let el=document.createElement('button');el.className='pin';el.style.cssText='left:0;top:0;will-change:transform';el.ariaLabel=name+' · '+city;el.onpointerenter=e=>{if(!drag&&!lock&&directory.hidden&&e.pointerType==='mouse'){expand(el);show(i,false)}};el.onpointerleave=leave;el.onclick=()=>show(i,true);pins.append(el)
 })
-people.map(([name,city,a,b],i)=>({name,city,a,b,i}))
- .sort((a,b)=>a.name.localeCompare(b.name,"fr",{sensitivity:"base"}))
+function renderDirectory(){
+ directory.querySelectorAll('button').forEach(button=>button.remove())
+ people.map(([name,city,a,b],i)=>({name,city,a,b,i}))
+ .sort((a,b)=>a.name.localeCompare(b.name,document.documentElement.lang,{sensitivity:"base"}))
  .forEach(({name,city,a,b,i})=>{
  let item=document.createElement('button');item.innerHTML=name+'<small>'+city+'</small>';item.onclick=()=>{lon=a;lat=b;flush();show(i,true)};directory.append(item)
 })
 
+}
 // Le halo reste indépendant du canevas animé.
 const halo=document.createElement('div')
 halo.style.cssText='position:absolute;pointer-events:none;border-radius:50%;background:radial-gradient(circle closest-side,#021945ef,#053885f5 78%,#057dd4 96.5%,#6aeaff);box-shadow:0 0 44px #099bff;outline:1.8px solid #caffff'
@@ -764,4 +773,43 @@ reset.onclick=()=>{[lon,lat]=initialView;z=1;zoom(0)}
 list.onclick=()=>{collapse();hide();directory.hidden=!directory.hidden}
 onkeydown=e=>{if(e.key==='Escape'){collapse();hide();directory.hidden=true}}
 full.hidden=!document.fullscreenEnabled;full.onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
-if(matchMedia('(pointer:coarse)').matches)document.querySelector('.hint').lastChild.textContent='Glissez pour tourner · Touchez un point'
+const coarse=matchMedia('(pointer:coarse)')
+const notice=document.querySelector('.notice')
+const frenchNotice=notice.textContent
+function renderLanguage(){
+ const t=(fr,en)=>english?en:fr
+ document.documentElement.lang=t('fr','en')
+ people=english?englishPeople:frenchPeople
+ const atlas=t('Atlas des personnages','Character Atlas')
+ document.title='CEREBRO — '+atlas
+ document.querySelector('.logo span').textContent=atlas
+ languageButton.querySelector('span').textContent=t('EN','FR')
+ languageButton.title=languageButton.ariaLabel=t('Passer en anglais','Switch to French')
+ list.ariaLabel=list.querySelector('span').textContent=t('Personnages','Characters')
+ full.ariaLabel=t('Plein écran','Full screen')
+ minus.ariaLabel=t('Zoom arrière','Zoom out')
+ plus.ariaLabel=t('Zoom avant','Zoom in')
+ reset.ariaLabel=t('Recentrer','Recenter')
+ bio.ariaLabel=t('Fiche du personnage','Character profile')
+ const count=people.length+t(' personnages',' characters')
+ document.querySelector('.status').textContent=count
+ directory.querySelector('.small').textContent=t('Les ','All ')+count
+ document.querySelector('.hint').lastChild.textContent=coarse.matches
+  ? t('Glissez pour tourner · Touchez un point','Drag to rotate · Tap a point')
+  : t('Glissez pour tourner · Survolez un point','Drag to rotate · Hover over a point')
+ notice.textContent=t(frenchNotice,'Cerebro is an unofficial fan project with no affiliation to Marvel. All featured characters belong to Marvel.')
+ people.forEach(([name,city],i)=>pins.children[i].ariaLabel=name+' · '+city)
+ renderDirectory()
+ if(!bio.hidden){
+  const scroll=bio.scrollTop
+  show(Array.from(pins.children).indexOf(selected),lock)
+  bio.scrollTop=scroll
+  if(!lock)leave()
+ }
+}
+languageButton.onclick=()=>{
+ english=!english
+ renderLanguage()
+ try { localStorage.setItem('cerebro.language',document.documentElement.lang) } catch {}
+}
+renderLanguage()
