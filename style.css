@@ -63,18 +63,10 @@ footer{bottom:0;padding-bottom:12px;flex-wrap:wrap}
 .profile>div{flex:1;min-width:0;overflow-wrap:anywhere}
 #directory button{white-space:nowrap;gap:10px;text-align:left;height:auto;min-height:50px}
 @media(max-width:600px){footer{gap:8px}.profile h2{font-size:clamp(18px,5.5vw,25px)}}
-#languages{position:relative;z-index:5;pointer-events:auto}
-#language{display:flex;align-items:center;cursor:pointer;list-style:none;height:44px;padding:0 12px;gap:8px;border:1px solid #76eaff;border-radius:24px;background:#093351;box-shadow:0 0 14px #4cdfff33}
-#language::-webkit-details-marker{display:none}
-#language::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
-#languages[open] summary::after{transform:translateY(2px) rotate(225deg)}
-#language:hover,#language:focus-visible,#languages[open] summary{background:#125579;outline:2px solid #9af4ff}
-#languages svg{width:26px;height:16px;stroke:none;border-radius:2px;pointer-events:none}
-#language-options{position:absolute;right:0;top:calc(100% + 9px);padding:6px;background:#041627;border:1px solid #5594ae;border-radius:16px;box-shadow:0 12px 32px #001121aa}
-#language-options button{width:100%;min-width:156px;justify-content:flex-start;border-radius:11px;border-color:transparent;padding:0 10px}
-#language-options button[aria-pressed=true]{color:#90f4ff;background:#103854}
-#language-options button[aria-pressed=true]::after{content:"✓";margin-left:auto}
-#language-options button:hover,#language-options button:focus-visible{border-color:#76eaff}
+#language{position:relative;z-index:5;padding:0 12px;gap:8px;border-color:#76eaff;background:#093351;box-shadow:0 0 14px #4cdfff33}
+#language:hover,#language:focus-visible{background:#125579;outline:2px solid #9af4ff}
+#language svg{width:26px;height:16px;stroke:none;border-radius:2px;pointer-events:none}
+html[lang="fr"] #language .flag-en,html[lang="en"] #language .flag-fr{display:none}
 #bio{max-height:min(80dvh,740px,calc(96dvh - 62px))}
 @media(max-width:960px){.logo span{display:none}}
 @media(max-width:480px){#list span{display:none}#list{width:44px;padding:0}#language{padding:0 10px;gap:6px}}
