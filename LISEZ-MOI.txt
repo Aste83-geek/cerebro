@@ -9,7 +9,8 @@ Un serveur local permet au navigateur de charger land.json.
 main.js contient les fiches françaises, les coordonnées et les textes de l’interface.
 profiles-en.js contient les fiches anglaises, associées par nom de personnage.
 Publiez les deux scripts avec index.html, style.css et les autres ressources.
-Le bouton EN ou FR mémorise le choix dans le navigateur (cerebro.language).
+Le drapeau indique la langue active. Cliquez dessus pour choisir Français ou English.
+Le navigateur mémorise le choix (cerebro.language).
 
 index.html contient l’interface et style.css son apparence.
 room.webp est le décor. font.woff2 contient Space Grotesk.

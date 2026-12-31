@@ -771,8 +771,18 @@ earth.onwheel=e=>{
 }
 reset.onclick=()=>{[lon,lat]=initialView;z=1;zoom(0)}
 list.onclick=()=>{collapse();hide();directory.hidden=!directory.hidden}
-onkeydown=e=>{if(e.key==='Escape'){collapse();hide();directory.hidden=true}}
+onkeydown=e=>{
+ if(e.key!=='Escape')return
+ if(languageMenu.open){
+  languageMenu.open=false
+  languageButton.focus()
+  return
+ }
+ collapse();hide();directory.hidden=true
+}
 full.hidden=!document.fullscreenEnabled;full.onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
+const languageMenu=document.getElementById('languages')
+const languageOptions=languageMenu.querySelectorAll('button')
 const coarse=matchMedia('(pointer:coarse)')
 const notice=document.querySelector('.notice')
 const frenchNotice=notice.textContent
@@ -783,8 +793,15 @@ function renderLanguage(){
  const atlas=t('Atlas des personnages','Character Atlas')
  document.title='CEREBRO — '+atlas
  document.querySelector('.logo span').textContent=atlas
- languageButton.querySelector('span').textContent=t('EN','FR')
- languageButton.title=languageButton.ariaLabel=t('Passer en anglais','Switch to French')
+ const current=document.documentElement.lang
+ for(const option of languageOptions){
+  option.setAttribute('aria-pressed',String(option.lang===current))
+  if(option.lang===current){
+   languageButton.querySelector('svg').replaceWith(option.querySelector('svg').cloneNode(true))
+  }
+ }
+ languageButton.querySelector('span').textContent=current.toUpperCase()
+ languageButton.setAttribute('aria-label',t('Choisir la langue (FR)','Choose language (EN)'))
  list.ariaLabel=list.querySelector('span').textContent=t('Personnages','Characters')
  full.ariaLabel=t('Plein écran','Full screen')
  minus.ariaLabel=t('Zoom arrière','Zoom out')
@@ -807,9 +824,19 @@ function renderLanguage(){
   if(!lock)leave()
  }
 }
-languageButton.onclick=()=>{
- english=!english
- renderLanguage()
- try { localStorage.setItem('cerebro.language',document.documentElement.lang) } catch {}
+for(const option of languageOptions){
+ option.onclick=()=>{
+  languageMenu.open=false
+  languageButton.focus()
+  if(option.lang===document.documentElement.lang)return
+  english=option.lang==='en'
+  renderLanguage()
+  try { localStorage.setItem('cerebro.language',option.lang) } catch {}
+ }
 }
+function closeOutsideMenu(event){
+ if(!languageMenu.contains(event.target))languageMenu.open=false
+}
+document.addEventListener('pointerdown',closeOutsideMenu)
+document.addEventListener('focusin',closeOutsideMenu)
 renderLanguage()

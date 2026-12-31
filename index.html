@@ -1,6 +1,6 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CEREBRO — Atlas des personnages</title>
 <link rel="icon" href="x_logo.webp" type="image/webp">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <canvas id="earth">
 </canvas>
 <div id="pins">
@@ -19,15 +19,23 @@
 <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
 </svg>
 </button>
-<button id="language" aria-label="Passer en anglais">
-<svg aria-hidden="true" viewBox="0 0 60 36">
+<details id="languages">
+<summary id="language" aria-label="Choisir la langue (FR)"><svg aria-hidden="true" viewBox="0 0 60 36">
+<g class="fr"><rect width="60" height="36" fill="white"/><rect width="20" height="36" fill="#002395"/><rect x="40" width="20" height="36" fill="#ed2939"/></g>
+</svg><span>FR</span></summary>
+<div id="language-options">
+<button type="button" lang="fr" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 60 36">
+<g class="fr"><rect width="60" height="36" fill="white"/><rect width="20" height="36" fill="#002395"/><rect x="40" width="20" height="36" fill="#ed2939"/></g>
+</svg>Français</button>
+<button type="button" lang="en" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 60 36">
 <g class="gb"><rect width="60" height="36" fill="#123476"/>
 <path d="M0 0L60 36M0 36L60 0" stroke="white" stroke-width="8"/>
 <path d="M0 0L60 36M0 36L60 0" stroke="#cf1635" stroke-width="3"/>
 <path d="M30 0V36M0 18H60" stroke="white" stroke-width="12"/>
 <path d="M30 0V36M0 18H60" stroke="#cf1635" stroke-width="7"/></g>
-<g class="fr"><rect width="60" height="36" fill="white"/><rect width="20" height="36" fill="#002395"/><rect x="40" width="20" height="36" fill="#ed2939"/></g>
-</svg><span>EN</span></button>
+</svg>English</button>
+</div>
+</details>
 </div>
 </header>
 <footer>
@@ -56,7 +64,7 @@
 </aside>
 <script src="geo.js">
 </script>
-<script src="profiles-en.js"></script>
-<script src="main.js">
+<script src="profiles-en.js?v=3"></script>
+<script src="main.js?v=3">
 </script>
 </html>
